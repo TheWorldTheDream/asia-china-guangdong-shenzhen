@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440304-futian-lm-270044910",
+  "slug": "futian-lm-270044910",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/futian",
+  "adcode": "440304",
+  "name": "中洲大厦",
+  "nameEn": "Futian 200m High-Rise (270044910)",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.058604,
+    "lat": 22.540017,
+    "baseAltM": 6.46,
+    "yawDeg": 90.0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      270044910
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "中洲大厦",
+    "officialNameEn": "Futian 200m High-Rise (270044910)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 190.0,
+    "architecturalHeightM": 200.0,
+    "floors": 51,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底（60.8m × 41.9m）与高度（200.0m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/270044910",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+      "https://www.skyscrapercenter.com/city/shenzhen"
+    ],
+    "photoReferences": [
+      {
+        "title": "中洲大厦 — Architectural & Footprint Verification (way/270044910)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+        "sourceUrl": "https://www.openstreetmap.org/way/270044910",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 中洲大厦 at (114.05860°E, 22.54002°N), height 200.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "中洲大厦 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 中洲大厦.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/futian-lm-270044910.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/futian/landmarks/futian-lm-270044910.glb",
+    "sha256": "66dbc3464b4851a7672ef032d0dcb0762fbff5504bbd985b87bb76a53752049a",
+    "bytes": 366024,
+    "vertices": 9103,
+    "triangles": 4652,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_teal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

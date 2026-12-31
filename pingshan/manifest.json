@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-7a2a67dbf8a3",
+  "id": "asia/china/guangdong/shenzhen/pingshan",
+  "adcode": "440310",
+  "name": "深圳市坪山区（燕子湖会展中心 · 新能源智造基地）",
+  "nameEn": "Pingshan District, Shenzhen (Yanzihu Convention Center · NEV Smart Manufacturing Base)",
+  "description": "深圳市坪山区（燕子湖会展中心 · 新能源智造基地）开源三维数字孪生区块：真实海岸线/水动力地形、PBR 路网、2,718 栋全区建筑及 100% 百米以上超高层与代表性地标 LoD3 精模。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 114.3465,
+    "lat": 22.6915,
+    "altM": 0.0
+  },
+  "bounds": [
+    114.25801,
+    22.6235,
+    114.463,
+    22.79634
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "深圳市坪山区（燕子湖会展中心 · 新能源智造基地）天际线总览",
+      "lon": 114.3465,
+      "lat": 22.6915,
+      "altM": 460.0,
+      "headingDeg": 35,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "核心街区漫步",
+      "lon": 114.3465,
+      "lat": 22.6915,
+      "altM": 6.5,
+      "headingDeg": 45,
+      "pitchDeg": 4
+    },
+    "drone": {
+      "name": "低空FPV穿越",
+      "lon": 114.3465,
+      "lat": 22.6915,
+      "altM": 125.0,
+      "headingDeg": 60,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "城市主干道巡航",
+      "lon": 114.3465,
+      "lat": 22.6915,
+      "altM": 7.0,
+      "headingDeg": 0,
+      "pitchDeg": -4
+    },
+    "cruise": {
+      "name": "水岸观景巡航",
+      "lon": 114.3465,
+      "lat": 22.6915,
+      "altM": 14.5,
+      "headingDeg": 120,
+      "pitchDeg": 3
+    }
+  },
+  "stats": {
+    "buildingsCount": 2692,
+    "buildingsMidCount": 2279,
+    "landmarkCutouts": 413,
+    "landmarksCount": 416,
+    "landmarkBuildingsCount": 416,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 594,
+      "dsm": 17,
+      "typology": 2081
+    },
+    "buildingArchetypes": {
+      "academic_campus": 271,
+      "residential_balcony_tower": 1026,
+      "industrial_depot": 223,
+      "modern_curtain_tower": 617,
+      "jiangnan_heritage": 79,
+      "financial_gold_tower": 39,
+      "tech_headquarters": 24
+    },
+    "maxBuildingHeightM": 190.5,
+    "elevationRangeM": [
+      18.26,
+      643.79
+    ],
+    "bytes": {
+      "terrainLow": 535140,
+      "terrainMid": 3645956,
+      "water": 1084416,
+      "roads": 8582640,
+      "buildingsLow": 5343000,
+      "buildingsMid": 10836948
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 22369,
+      "roads": 145656,
+      "buildingsLow": 57970,
+      "buildingsMid": 146970
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 2,718 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
+      "notes": "100% >100m towers (309) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

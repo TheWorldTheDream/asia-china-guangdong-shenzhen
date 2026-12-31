@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440305-china-resources-spring-bamboo",
+  "slug": "china-resources-spring-bamboo",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/nanshan",
+  "adcode": "440305",
+  "name": "中国华润大厦（春笋）",
+  "nameEn": "China Resources Tower (Spring Bamboo)",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.941611,
+    "lat": 22.517785,
+    "baseAltM": 2.21,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 46.0,
+    "replacesOsmIds": [
+      529272473
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "中国华润大厦（春笋）",
+    "officialNameEn": "China Resources Tower (Spring Bamboo)",
+    "architect": "Kohn Pedersen Fox (KPF)",
+    "structuralHeightM": 368.9,
+    "architecturalHeightM": 392.5,
+    "floors": 68,
+    "structuralSystem": "360°外向法线校验子弹形圆形截面无内柱筒体 + 56根外部银色不锈钢密柱肋架汇聚60米菱形斜交网壳尖顶",
+    "keyFeaturesVerified": [
+      "严格数学抛物线春笋鼓腹渐收旋转曲面，100% 360°全周外向法线实测校验（dot(normal, radial) > 0）",
+      "完整建构56根外部银色竖向结构肋条并在332.5–392.5米塔冠段过渡为28主肋+双向螺旋斜交菱形网壳尖锥"
+    ],
+    "nightLighting": {
+      "signature": "深圳湾春笋60米透光金色竹笋尖顶灯笼内透 + 56根竖向银肋与环形星光带",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/529272473",
+      "https://commons.wikimedia.org/wiki/Category:China_Resources_Headquarters",
+      "https://www.skyscrapercenter.com/building/china-resources-tower/11517"
+    ],
+    "photoReferences": [
+      {
+        "title": "中国华润大厦（春笋） — Architectural & Footprint Verification (way/529272473)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:China_Resources_Headquarters",
+        "sourceUrl": "https://www.openstreetmap.org/way/529272473",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 中国华润大厦（春笋） at (113.94161°E, 22.51778°N), height 392.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "中国华润大厦（春笋） — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/china-resources-tower/11517",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 中国华润大厦（春笋）.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/china-resources-spring-bamboo.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/nanshan/landmarks/china-resources-spring-bamboo.glb",
+    "sha256": "22f64af296a726e6ccb03124d95e9eea3592436306dd8427effdcdeb885a92c5",
+    "bytes": 1870040,
+    "vertices": 44706,
+    "triangles": 35400,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/build_shenzhen_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

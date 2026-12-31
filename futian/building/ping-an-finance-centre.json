@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440304-ping-an-finance-centre",
+  "slug": "ping-an-finance-centre",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/futian",
+  "adcode": "440304",
+  "name": "深圳平安金融中心",
+  "nameEn": "Ping An Finance Centre",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.050355,
+    "lat": 22.53664,
+    "baseAltM": 7.03,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 52.0,
+    "replacesOsmIds": [
+      535860513
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "深圳平安金融中心",
+    "officialNameEn": "Ping An Finance Centre",
+    "architect": "Kohn Pedersen Fox (KPF) · Thornton Tomasetti",
+    "structuralHeightM": 563.2,
+    "architecturalHeightM": 599.1,
+    "floors": 115,
+    "structuralSystem": "8根外露巨型不锈钢V形复合柱 + 带切角方形渐收玻璃塔身 + 折面多面体水晶金字塔塔冠与塔尖",
+    "keyFeaturesVerified": [
+      "KPF 599.1米深圳第一高楼标志性8根外露不锈钢巨型角柱自裙房连续渐收直抵568米多面体水晶塔冠",
+      "四面切角方形超白玻璃幕墙塔身、5道双层避难设备百叶环带、PAFC商业中庭裙房与31.1米顶部金属天线桅杆"
+    ],
+    "nightLighting": {
+      "signature": "599.1米水晶折面塔冠天际追光 + 8道巨型外柱垂直流光带 + 5层避难层环光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/535860513",
+      "https://commons.wikimedia.org/wiki/Category:Ping_An_Finance_Centre",
+      "https://www.skyscrapercenter.com/building/ping-an-finance-center/54"
+    ],
+    "photoReferences": [
+      {
+        "title": "深圳平安金融中心 — Architectural & Footprint Verification (way/535860513)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Ping_An_Finance_Centre",
+        "sourceUrl": "https://www.openstreetmap.org/way/535860513",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 深圳平安金融中心 at (114.05035°E, 22.53664°N), height 599.1m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "深圳平安金融中心 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/ping-an-finance-center/54",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 深圳平安金融中心.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/ping-an-finance-centre.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/futian/landmarks/ping-an-finance-centre.glb",
+    "sha256": "801b102cd7a666bfcc930dfb79c53f105ec1978490b5fdc0e0fc75a8bfa20bda",
+    "bytes": 361704,
+    "vertices": 8946,
+    "triangles": 4856,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_sky",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/build_shenzhen_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

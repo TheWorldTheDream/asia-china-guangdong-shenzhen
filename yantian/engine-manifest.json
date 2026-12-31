@@ -1,0 +1,8360 @@
+{
+  "schemaVersion": "theworld.engine-export/v1",
+  "regionId": "asia/china/guangdong/shenzhen/yantian",
+  "name": "深圳市盐田区（盐田国际集装箱港 · 大小梅沙海滨 · 东部华侨城）",
+  "nameEn": "Yantian District, Shenzhen (Yantian International Container Port · Dameisha Beach · OCT East)",
+  "wgs84Origin": {
+    "lon": 114.2365,
+    "lat": 22.558,
+    "altM": 0.0
+  },
+  "bounds": [
+    114.197,
+    22.53324,
+    114.363,
+    22.66184
+  ],
+  "ogc3DTileset": "tileset.json",
+  "coordinateConventions": {
+    "sourceGlb": "glTF 2.0 Standard Right-Handed Y-Up Meters (+X East, +Y Up, -Z North)",
+    "unity": "Unity Left-Handed Y-Up Meters (1 unit = 1m). Supported via Cesium for Unity (tileset.json) or TheWorldRegionLoader.cs (glTFast).",
+    "unreal": "UE5 Left-Handed Z-Up Centimeters (1 unit = 1cm). Supported via Cesium for Unreal (tileset.json) or import_theworld_region.py (Interchange + Nanite)."
+  },
+  "baseLayers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "landmarks": [
+    {
+      "id": "yantian-port-maritime-center",
+      "name": "盐田壹海国际海滨航运中心",
+      "nameEn": "Yantian One City Maritime Center",
+      "file": "landmarks/yantian-port-maritime-center.glb",
+      "wgs84": {
+        "lon": 114.233416,
+        "lat": 22.554755,
+        "baseAltM": 8.48
+      },
+      "threejs": {
+        "positionM": [
+          -317.2,
+          8.48,
+          359.344
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          317.2,
+          8.48,
+          359.344
+        ],
+        "worldEnuPositionM": [
+          -317.2,
+          8.48,
+          -359.344
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -35934.44,
+          -31719.96,
+          848.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1428934884",
+      "name": "盐田200米超高层地标 (1428934884)",
+      "nameEn": "Yantian 200m High-Rise (1428934884)",
+      "file": "landmarks/yantian-lm-1428934884.glb",
+      "wgs84": {
+        "lon": 114.261049,
+        "lat": 22.586234,
+        "baseAltM": 8.14
+      },
+      "threejs": {
+        "positionM": [
+          2524.946,
+          8.14,
+          -3126.573
+        ],
+        "rotationYDeg": 34.81,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2524.946,
+          8.14,
+          -3126.573
+        ],
+        "worldEnuPositionM": [
+          2524.946,
+          8.14,
+          3126.573
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -34.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          312657.29,
+          252494.59,
+          814.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -34.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156550",
+      "name": "盐田154米超高层地标 (1253156550)",
+      "nameEn": "Yantian 154m High-Rise (1253156550)",
+      "file": "landmarks/yantian-lm-1253156550.glb",
+      "wgs84": {
+        "lon": 114.244469,
+        "lat": 22.593225,
+        "baseAltM": 27.69
+      },
+      "threejs": {
+        "positionM": [
+          819.638,
+          27.69,
+          -3900.741
+        ],
+        "rotationYDeg": -140.41,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -819.638,
+          27.69,
+          -3900.741
+        ],
+        "worldEnuPositionM": [
+          819.638,
+          27.69,
+          3900.741
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          140.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          390074.13,
+          81963.8,
+          2769.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          140.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156551",
+      "name": "盐田154米超高层地标 (1253156551)",
+      "nameEn": "Yantian 154m High-Rise (1253156551)",
+      "file": "landmarks/yantian-lm-1253156551.glb",
+      "wgs84": {
+        "lon": 114.244785,
+        "lat": 22.592897,
+        "baseAltM": 26.86
+      },
+      "threejs": {
+        "positionM": [
+          852.14,
+          26.86,
+          -3864.419
+        ],
+        "rotationYDeg": -140.38,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -852.14,
+          26.86,
+          -3864.419
+        ],
+        "worldEnuPositionM": [
+          852.14,
+          26.86,
+          3864.419
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          140.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          386441.93,
+          85213.97,
+          2686.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          140.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156552",
+      "name": "盐田154米超高层地标 (1253156552)",
+      "nameEn": "Yantian 154m High-Rise (1253156552)",
+      "file": "landmarks/yantian-lm-1253156552.glb",
+      "wgs84": {
+        "lon": 114.245114,
+        "lat": 22.592578,
+        "baseAltM": 25.69
+      },
+      "threejs": {
+        "positionM": [
+          885.978,
+          25.69,
+          -3829.094
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -885.978,
+          25.69,
+          -3829.094
+        ],
+        "worldEnuPositionM": [
+          885.978,
+          25.69,
+          3829.094
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          382909.39,
+          88597.84,
+          2569.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156553",
+      "name": "盐田154米超高层地标 (1253156553)",
+      "nameEn": "Yantian 154m High-Rise (1253156553)",
+      "file": "landmarks/yantian-lm-1253156553.glb",
+      "wgs84": {
+        "lon": 114.245433,
+        "lat": 22.592261,
+        "baseAltM": 24.45
+      },
+      "threejs": {
+        "positionM": [
+          918.789,
+          24.45,
+          -3793.99
+        ],
+        "rotationYDeg": -10.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -918.789,
+          24.45,
+          -3793.99
+        ],
+        "worldEnuPositionM": [
+          918.789,
+          24.45,
+          3793.99
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          10.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          379399.0,
+          91878.86,
+          2445.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          10.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1273292276",
+      "name": "盐田152米超高层地标 (1273292276)",
+      "nameEn": "Yantian 152m High-Rise (1273292276)",
+      "file": "landmarks/yantian-lm-1273292276.glb",
+      "wgs84": {
+        "lon": 114.26572,
+        "lat": 22.58445,
+        "baseAltM": 6.95
+      },
+      "threejs": {
+        "positionM": [
+          3005.374,
+          6.95,
+          -2929.017
+        ],
+        "rotationYDeg": -127.9,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3005.374,
+          6.95,
+          -2929.017
+        ],
+        "worldEnuPositionM": [
+          3005.374,
+          6.95,
+          2929.017
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          127.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          292901.65,
+          300537.38,
+          695.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          127.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140954",
+      "name": "1栋D座",
+      "nameEn": "Yantian 150m High-Rise (1412140954)",
+      "file": "landmarks/yantian-lm-1412140954.glb",
+      "wgs84": {
+        "lon": 114.241608,
+        "lat": 22.592099,
+        "baseAltM": 39.79
+      },
+      "threejs": {
+        "positionM": [
+          525.375,
+          39.79,
+          -3776.05
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -525.375,
+          39.79,
+          -3776.05
+        ],
+        "worldEnuPositionM": [
+          525.375,
+          39.79,
+          3776.05
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          377605.05,
+          52537.47,
+          3979.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140953",
+      "name": "1栋A座",
+      "nameEn": "Yantian 150m High-Rise (1412140953)",
+      "file": "landmarks/yantian-lm-1412140953.glb",
+      "wgs84": {
+        "lon": 114.242734,
+        "lat": 22.591116,
+        "baseAltM": 39.62
+      },
+      "threejs": {
+        "positionM": [
+          641.188,
+          39.62,
+          -3667.195
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -641.188,
+          39.62,
+          -3667.195
+        ],
+        "worldEnuPositionM": [
+          641.188,
+          39.62,
+          3667.195
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          366719.51,
+          64118.75,
+          3962.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140951",
+      "name": "1栋C座",
+      "nameEn": "Yantian 150m High-Rise (1412140951)",
+      "file": "landmarks/yantian-lm-1412140951.glb",
+      "wgs84": {
+        "lon": 114.241956,
+        "lat": 22.59176,
+        "baseAltM": 40.13
+      },
+      "threejs": {
+        "positionM": [
+          561.168,
+          40.13,
+          -3738.51
+        ],
+        "rotationYDeg": 47.78,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -561.168,
+          40.13,
+          -3738.51
+        ],
+        "worldEnuPositionM": [
+          561.168,
+          40.13,
+          3738.51
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -47.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          373851.03,
+          56116.77,
+          4013.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -47.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140952",
+      "name": "1栋B座",
+      "nameEn": "Yantian 150m High-Rise (1412140952)",
+      "file": "landmarks/yantian-lm-1412140952.glb",
+      "wgs84": {
+        "lon": 114.242365,
+        "lat": 22.591411,
+        "baseAltM": 40.17
+      },
+      "threejs": {
+        "positionM": [
+          603.235,
+          40.17,
+          -3699.863
+        ],
+        "rotationYDeg": 47.78,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -603.235,
+          40.17,
+          -3699.863
+        ],
+        "worldEnuPositionM": [
+          603.235,
+          40.17,
+          3699.863
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -47.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          369986.28,
+          60323.47,
+          4017.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -47.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1553758943",
+      "name": "北区2#A",
+      "nameEn": "Yantian 147m High-Rise (1553758943)",
+      "file": "landmarks/yantian-lm-1553758943.glb",
+      "wgs84": {
+        "lon": 114.224142,
+        "lat": 22.554506,
+        "baseAltM": 16.71
+      },
+      "threejs": {
+        "positionM": [
+          -1271.061,
+          16.71,
+          386.918
+        ],
+        "rotationYDeg": -47.53,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1271.061,
+          16.71,
+          386.918
+        ],
+        "worldEnuPositionM": [
+          -1271.061,
+          16.71,
+          -386.918
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          47.53,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -38691.81,
+          -127106.12,
+          1671.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          47.53,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1553758944",
+      "name": "北区2#B",
+      "nameEn": "Yantian 147m High-Rise (1553758944)",
+      "file": "landmarks/yantian-lm-1553758944.glb",
+      "wgs84": {
+        "lon": 114.224394,
+        "lat": 22.554731,
+        "baseAltM": 16.6
+      },
+      "threejs": {
+        "positionM": [
+          -1245.142,
+          16.6,
+          362.002
+        ],
+        "rotationYDeg": 139.42,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1245.142,
+          16.6,
+          362.002
+        ],
+        "worldEnuPositionM": [
+          -1245.142,
+          16.6,
+          -362.002
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -139.42,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -36200.21,
+          -124514.22,
+          1660.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -139.42,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554166626",
+      "name": "盐田144米超高层地标 (1554166626)",
+      "nameEn": "Yantian 144m High-Rise (1554166626)",
+      "file": "landmarks/yantian-lm-1554166626.glb",
+      "wgs84": {
+        "lon": 114.239047,
+        "lat": 22.559252,
+        "baseAltM": 4.41
+      },
+      "threejs": {
+        "positionM": [
+          261.967,
+          4.41,
+          -138.644
+        ],
+        "rotationYDeg": -47.15,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -261.967,
+          4.41,
+          -138.644
+        ],
+        "worldEnuPositionM": [
+          261.967,
+          4.41,
+          138.644
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          47.15,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          13864.38,
+          26196.74,
+          441.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          47.15,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554166634",
+      "name": "壹海中心",
+      "nameEn": "Yantian 137m High-Rise (1554166634)",
+      "file": "landmarks/yantian-lm-1554166634.glb",
+      "wgs84": {
+        "lon": 114.232752,
+        "lat": 22.557426,
+        "baseAltM": 8.36
+      },
+      "threejs": {
+        "positionM": [
+          -385.494,
+          8.36,
+          63.564
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          385.494,
+          8.36,
+          63.564
+        ],
+        "worldEnuPositionM": [
+          -385.494,
+          8.36,
+          -63.564
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -6356.35,
+          -38549.42,
+          836.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140978",
+      "name": "山海四季城3期·四季公馆D座",
+      "nameEn": "Yantian 130m High-Rise (1412140978)",
+      "file": "landmarks/yantian-lm-1412140978.glb",
+      "wgs84": {
+        "lon": 114.249072,
+        "lat": 22.595693,
+        "baseAltM": 14.87
+      },
+      "threejs": {
+        "positionM": [
+          1293.072,
+          14.87,
+          -4174.042
+        ],
+        "rotationYDeg": 32.54,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1293.072,
+          14.87,
+          -4174.042
+        ],
+        "worldEnuPositionM": [
+          1293.072,
+          14.87,
+          4174.042
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          417404.23,
+          129307.18,
+          1487.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140979",
+      "name": "山海四季城3期·四季公馆期B座",
+      "nameEn": "Yantian 130m High-Rise (1412140979)",
+      "file": "landmarks/yantian-lm-1412140979.glb",
+      "wgs84": {
+        "lon": 114.24927,
+        "lat": 22.594744,
+        "baseAltM": 13.59
+      },
+      "threejs": {
+        "positionM": [
+          1313.437,
+          13.59,
+          -4068.952
+        ],
+        "rotationYDeg": 32.54,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1313.437,
+          13.59,
+          -4068.952
+        ],
+        "worldEnuPositionM": [
+          1313.437,
+          13.59,
+          4068.952
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          406895.21,
+          131343.68,
+          1359.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140977",
+      "name": "山海四季城3期·四季公馆A座",
+      "nameEn": "Yantian 130m High-Rise (1412140977)",
+      "file": "landmarks/yantian-lm-1412140977.glb",
+      "wgs84": {
+        "lon": 114.248783,
+        "lat": 22.595066,
+        "baseAltM": 14.12
+      },
+      "threejs": {
+        "positionM": [
+          1263.347,
+          14.12,
+          -4104.61
+        ],
+        "rotationYDeg": 32.54,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1263.347,
+          14.12,
+          -4104.61
+        ],
+        "worldEnuPositionM": [
+          1263.347,
+          14.12,
+          4104.61
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          410460.97,
+          126334.72,
+          1412.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140980",
+      "name": "山海四季城3期·四季公馆C座",
+      "nameEn": "Yantian 130m High-Rise (1412140980)",
+      "file": "landmarks/yantian-lm-1412140980.glb",
+      "wgs84": {
+        "lon": 114.249625,
+        "lat": 22.595382,
+        "baseAltM": 14.33
+      },
+      "threejs": {
+        "positionM": [
+          1349.95,
+          14.33,
+          -4139.603
+        ],
+        "rotationYDeg": 32.54,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1349.95,
+          14.33,
+          -4139.603
+        ],
+        "worldEnuPositionM": [
+          1349.95,
+          14.33,
+          4139.603
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          413960.29,
+          134994.97,
+          1433.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1300928338",
+      "name": "山海四季城2期·华府B座",
+      "nameEn": "Yantian 130m High-Rise (1300928338)",
+      "file": "landmarks/yantian-lm-1300928338.glb",
+      "wgs84": {
+        "lon": 114.250138,
+        "lat": 22.594999,
+        "baseAltM": 13.67
+      },
+      "threejs": {
+        "positionM": [
+          1402.713,
+          13.67,
+          -4097.19
+        ],
+        "rotationYDeg": 32.54,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1402.713,
+          13.67,
+          -4097.19
+        ],
+        "worldEnuPositionM": [
+          1402.713,
+          13.67,
+          4097.19
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          409719.03,
+          140271.35,
+          1367.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -32.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1300928340",
+      "name": "山海四季城2期·华府C座",
+      "nameEn": "Yantian 130m High-Rise (1300928340)",
+      "file": "landmarks/yantian-lm-1300928340.glb",
+      "wgs84": {
+        "lon": 114.250678,
+        "lat": 22.594805,
+        "baseAltM": 13.33
+      },
+      "threejs": {
+        "positionM": [
+          1458.254,
+          13.33,
+          -4075.707
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1458.254,
+          13.33,
+          -4075.707
+        ],
+        "worldEnuPositionM": [
+          1458.254,
+          13.33,
+          4075.707
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          407570.71,
+          145825.43,
+          1333.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1300928341",
+      "name": "山海四季城2期·华府D座",
+      "nameEn": "Yantian 127m High-Rise (1300928341)",
+      "file": "landmarks/yantian-lm-1300928341.glb",
+      "wgs84": {
+        "lon": 114.250393,
+        "lat": 22.594233,
+        "baseAltM": 12.63
+      },
+      "threejs": {
+        "positionM": [
+          1428.941,
+          12.63,
+          -4012.365
+        ],
+        "rotationYDeg": -168.13,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1428.941,
+          12.63,
+          -4012.365
+        ],
+        "worldEnuPositionM": [
+          1428.941,
+          12.63,
+          4012.365
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          168.13,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          401236.51,
+          142894.11,
+          1263.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          168.13,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1300928339",
+      "name": "山海四季城2期·华府A座",
+      "nameEn": "Yantian 127m High-Rise (1300928339)",
+      "file": "landmarks/yantian-lm-1300928339.glb",
+      "wgs84": {
+        "lon": 114.249867,
+        "lat": 22.594398,
+        "baseAltM": 13.0
+      },
+      "threejs": {
+        "positionM": [
+          1374.84,
+          13.0,
+          -4030.637
+        ],
+        "rotationYDeg": 30.55,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1374.84,
+          13.0,
+          -4030.637
+        ],
+        "worldEnuPositionM": [
+          1374.84,
+          13.0,
+          4030.637
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -30.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          403063.68,
+          137484.02,
+          1300.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -30.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1245159245",
+      "name": "A栋",
+      "nameEn": "Block A",
+      "file": "landmarks/yantian-lm-1245159245.glb",
+      "wgs84": {
+        "lon": 114.221351,
+        "lat": 22.552503,
+        "baseAltM": 17.11
+      },
+      "threejs": {
+        "positionM": [
+          -1558.125,
+          17.11,
+          608.726
+        ],
+        "rotationYDeg": 133.75,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1558.125,
+          17.11,
+          608.726
+        ],
+        "worldEnuPositionM": [
+          -1558.125,
+          17.11,
+          -608.726
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -133.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -60872.6,
+          -155812.48,
+          1711.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -133.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1245739034",
+      "name": "1B栋",
+      "nameEn": "Block 1B",
+      "file": "landmarks/yantian-lm-1245739034.glb",
+      "wgs84": {
+        "lon": 114.226091,
+        "lat": 22.554185,
+        "baseAltM": 13.43
+      },
+      "threejs": {
+        "positionM": [
+          -1070.6,
+          13.43,
+          422.465
+        ],
+        "rotationYDeg": -49.85,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1070.6,
+          13.43,
+          422.465
+        ],
+        "worldEnuPositionM": [
+          -1070.6,
+          13.43,
+          -422.465
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          49.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -42246.5,
+          -107060.01,
+          1343.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          49.85,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554038983",
+      "name": "海蓝1座",
+      "nameEn": "Yantian 115m High-Rise (1554038983)",
+      "file": "landmarks/yantian-lm-1554038983.glb",
+      "wgs84": {
+        "lon": 114.232655,
+        "lat": 22.55343,
+        "baseAltM": 8.4
+      },
+      "threejs": {
+        "positionM": [
+          -395.471,
+          8.4,
+          506.072
+        ],
+        "rotationYDeg": -69.32,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          395.471,
+          8.4,
+          506.072
+        ],
+        "worldEnuPositionM": [
+          -395.471,
+          8.4,
+          -506.072
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          69.32,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -50607.2,
+          -39547.1,
+          840.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          69.32,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554038982",
+      "name": "海蓝2座",
+      "nameEn": "Yantian 115m High-Rise (1554038982)",
+      "file": "landmarks/yantian-lm-1554038982.glb",
+      "wgs84": {
+        "lon": 114.232386,
+        "lat": 22.552815,
+        "baseAltM": 7.02
+      },
+      "threejs": {
+        "positionM": [
+          -423.139,
+          7.02,
+          574.176
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          423.139,
+          7.02,
+          574.176
+        ],
+        "worldEnuPositionM": [
+          -423.139,
+          7.02,
+          -574.176
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -57417.58,
+          -42313.85,
+          702.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554038981",
+      "name": "天蓝1座",
+      "nameEn": "Yantian 115m High-Rise (1554038981)",
+      "file": "landmarks/yantian-lm-1554038981.glb",
+      "wgs84": {
+        "lon": 114.231763,
+        "lat": 22.551477,
+        "baseAltM": 5.06
+      },
+      "threejs": {
+        "positionM": [
+          -487.216,
+          5.06,
+          722.343
+        ],
+        "rotationYDeg": -61.27,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          487.216,
+          5.06,
+          722.343
+        ],
+        "worldEnuPositionM": [
+          -487.216,
+          5.06,
+          -722.343
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          61.27,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -72234.31,
+          -48721.61,
+          506.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          61.27,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554038985",
+      "name": "天蓝3座",
+      "nameEn": "Yantian 115m High-Rise (1554038985)",
+      "file": "landmarks/yantian-lm-1554038985.glb",
+      "wgs84": {
+        "lon": 114.232123,
+        "lat": 22.552196,
+        "baseAltM": 5.79
+      },
+      "threejs": {
+        "positionM": [
+          -450.189,
+          5.79,
+          642.723
+        ],
+        "rotationYDeg": 69.17,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          450.189,
+          5.79,
+          642.723
+        ],
+        "worldEnuPositionM": [
+          -450.189,
+          5.79,
+          -642.723
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -69.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -64272.26,
+          -45018.89,
+          579.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -69.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554038984",
+      "name": "天蓝2座",
+      "nameEn": "Yantian 115m High-Rise (1554038984)",
+      "file": "landmarks/yantian-lm-1554038984.glb",
+      "wgs84": {
+        "lon": 114.231902,
+        "lat": 22.55196,
+        "baseAltM": 5.47
+      },
+      "threejs": {
+        "positionM": [
+          -472.92,
+          5.47,
+          668.857
+        ],
+        "rotationYDeg": 127.34,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          472.92,
+          5.47,
+          668.857
+        ],
+        "worldEnuPositionM": [
+          -472.92,
+          5.47,
+          -668.857
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -127.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -66885.67,
+          -47291.95,
+          547.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -127.34,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1245159271",
+      "name": "盐田115米超高层地标 (1245159271)",
+      "nameEn": "Yantian 115m High-Rise (1245159271)",
+      "file": "landmarks/yantian-lm-1245159271.glb",
+      "wgs84": {
+        "lon": 114.234185,
+        "lat": 22.554436,
+        "baseAltM": 7.39
+      },
+      "threejs": {
+        "positionM": [
+          -238.105,
+          7.39,
+          394.67
+        ],
+        "rotationYDeg": 97.78,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          238.105,
+          7.39,
+          394.67
+        ],
+        "worldEnuPositionM": [
+          -238.105,
+          7.39,
+          -394.67
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -97.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -39466.98,
+          -23810.54,
+          739.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -97.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1245159270",
+      "name": "盐田115米超高层地标 (1245159270)",
+      "nameEn": "Yantian 115m High-Rise (1245159270)",
+      "file": "landmarks/yantian-lm-1245159270.glb",
+      "wgs84": {
+        "lon": 114.234415,
+        "lat": 22.553831,
+        "baseAltM": 6.7
+      },
+      "threejs": {
+        "positionM": [
+          -214.449,
+          6.7,
+          461.666
+        ],
+        "rotationYDeg": 123.75,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          214.449,
+          6.7,
+          461.666
+        ],
+        "worldEnuPositionM": [
+          -214.449,
+          6.7,
+          -461.666
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -123.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -46166.62,
+          -21444.92,
+          670.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -123.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1413438306",
+      "name": "4栋",
+      "nameEn": "Block 4",
+      "file": "landmarks/yantian-lm-1413438306.glb",
+      "wgs84": {
+        "lon": 114.234562,
+        "lat": 22.591865,
+        "baseAltM": 112.01
+      },
+      "threejs": {
+        "positionM": [
+          -199.33,
+          112.01,
+          -3750.138
+        ],
+        "rotationYDeg": -43.18,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          199.33,
+          112.01,
+          -3750.138
+        ],
+        "worldEnuPositionM": [
+          -199.33,
+          112.01,
+          3750.138
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          43.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          375013.78,
+          -19932.97,
+          11201.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          43.18,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1413438308",
+      "name": "2栋",
+      "nameEn": "Block 2",
+      "file": "landmarks/yantian-lm-1413438308.glb",
+      "wgs84": {
+        "lon": 114.234544,
+        "lat": 22.591174,
+        "baseAltM": 116.48
+      },
+      "threejs": {
+        "positionM": [
+          -201.181,
+          116.48,
+          -3673.618
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          201.181,
+          116.48,
+          -3673.618
+        ],
+        "worldEnuPositionM": [
+          -201.181,
+          116.48,
+          3673.618
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          367361.79,
+          -20118.11,
+          11648.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1413438305",
+      "name": "3栋",
+      "nameEn": "Block 3",
+      "file": "landmarks/yantian-lm-1413438305.glb",
+      "wgs84": {
+        "lon": 114.234046,
+        "lat": 22.591524,
+        "baseAltM": 126.66
+      },
+      "threejs": {
+        "positionM": [
+          -252.402,
+          126.66,
+          -3712.376
+        ],
+        "rotationYDeg": 95.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          252.402,
+          126.66,
+          -3712.376
+        ],
+        "worldEnuPositionM": [
+          -252.402,
+          126.66,
+          3712.376
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -95.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          371237.62,
+          -25240.2,
+          12666.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -95.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1413438307",
+      "name": "1栋",
+      "nameEn": "Block 1",
+      "file": "landmarks/yantian-lm-1413438307.glb",
+      "wgs84": {
+        "lon": 114.235133,
+        "lat": 22.5909,
+        "baseAltM": 105.28
+      },
+      "threejs": {
+        "positionM": [
+          -140.6,
+          105.28,
+          -3643.276
+        ],
+        "rotationYDeg": 153.53,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          140.6,
+          105.28,
+          -3643.276
+        ],
+        "worldEnuPositionM": [
+          -140.6,
+          105.28,
+          3643.276
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -153.53,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          364327.58,
+          -14060.05,
+          10528.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -153.53,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1413438311",
+      "name": "5栋",
+      "nameEn": "Block 5",
+      "file": "landmarks/yantian-lm-1413438311.glb",
+      "wgs84": {
+        "lon": 114.235005,
+        "lat": 22.591937,
+        "baseAltM": 102.63
+      },
+      "threejs": {
+        "positionM": [
+          -153.766,
+          102.63,
+          -3758.111
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          153.766,
+          102.63,
+          -3758.111
+        ],
+        "worldEnuPositionM": [
+          -153.766,
+          102.63,
+          3758.111
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          375811.09,
+          -15376.57,
+          10263.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156584",
+      "name": "2B座",
+      "nameEn": "Block 2B",
+      "file": "landmarks/yantian-lm-1253156584.glb",
+      "wgs84": {
+        "lon": 114.254711,
+        "lat": 22.589212,
+        "baseAltM": 12.84
+      },
+      "threejs": {
+        "positionM": [
+          1873.062,
+          12.84,
+          -3456.35
+        ],
+        "rotationYDeg": -119.28,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1873.062,
+          12.84,
+          -3456.35
+        ],
+        "worldEnuPositionM": [
+          1873.062,
+          12.84,
+          3456.35
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          119.28,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          345635.02,
+          187306.17,
+          1284.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          119.28,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156585",
+      "name": "2A座",
+      "nameEn": "Block 2A",
+      "file": "landmarks/yantian-lm-1253156585.glb",
+      "wgs84": {
+        "lon": 114.255218,
+        "lat": 22.589084,
+        "baseAltM": 12.21
+      },
+      "threejs": {
+        "positionM": [
+          1925.208,
+          12.21,
+          -3442.176
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1925.208,
+          12.21,
+          -3442.176
+        ],
+        "worldEnuPositionM": [
+          1925.208,
+          12.21,
+          3442.176
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          344217.58,
+          192520.83,
+          1221.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-537897749",
+      "name": "盐田106米超高层地标 (537897749)",
+      "nameEn": "Yantian 106m High-Rise (537897749)",
+      "file": "landmarks/yantian-lm-537897749.glb",
+      "wgs84": {
+        "lon": 114.227461,
+        "lat": 22.555505,
+        "baseAltM": 12.28
+      },
+      "threejs": {
+        "positionM": [
+          -929.691,
+          12.28,
+          276.291
+        ],
+        "rotationYDeg": 137.61,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          929.691,
+          12.28,
+          276.291
+        ],
+        "worldEnuPositionM": [
+          -929.691,
+          12.28,
+          -276.291
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -137.61,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -27629.1,
+          -92969.11,
+          1228.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -137.61,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156529",
+      "name": "2栋",
+      "nameEn": "Block 2",
+      "file": "landmarks/yantian-lm-1253156529.glb",
+      "wgs84": {
+        "lon": 114.248069,
+        "lat": 22.5907,
+        "baseAltM": 18.19
+      },
+      "threejs": {
+        "positionM": [
+          1189.91,
+          18.19,
+          -3621.128
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1189.91,
+          18.19,
+          -3621.128
+        ],
+        "worldEnuPositionM": [
+          1189.91,
+          18.19,
+          3621.128
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          362112.82,
+          118991.0,
+          1819.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156531",
+      "name": "3栋",
+      "nameEn": "Block 3",
+      "file": "landmarks/yantian-lm-1253156531.glb",
+      "wgs84": {
+        "lon": 114.248616,
+        "lat": 22.589997,
+        "baseAltM": 18.01
+      },
+      "threejs": {
+        "positionM": [
+          1246.171,
+          18.01,
+          -3543.279
+        ],
+        "rotationYDeg": -34.38,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1246.171,
+          18.01,
+          -3543.279
+        ],
+        "worldEnuPositionM": [
+          1246.171,
+          18.01,
+          3543.279
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          34.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          354327.95,
+          124617.07,
+          1801.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          34.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156528",
+      "name": "1栋",
+      "nameEn": "Block 1",
+      "file": "landmarks/yantian-lm-1253156528.glb",
+      "wgs84": {
+        "lon": 114.247516,
+        "lat": 22.590915,
+        "baseAltM": 19.09
+      },
+      "threejs": {
+        "positionM": [
+          1133.032,
+          19.09,
+          -3644.937
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1133.032,
+          19.09,
+          -3644.937
+        ],
+        "worldEnuPositionM": [
+          1133.032,
+          19.09,
+          3644.937
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          364493.68,
+          113303.21,
+          1909.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1553758941",
+      "name": "南区3#A",
+      "nameEn": "Yantian 106m High-Rise (1553758941)",
+      "file": "landmarks/yantian-lm-1553758941.glb",
+      "wgs84": {
+        "lon": 114.224877,
+        "lat": 22.553917,
+        "baseAltM": 15.13
+      },
+      "threejs": {
+        "positionM": [
+          -1195.464,
+          15.13,
+          452.143
+        ],
+        "rotationYDeg": -42.6,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1195.464,
+          15.13,
+          452.143
+        ],
+        "worldEnuPositionM": [
+          -1195.464,
+          15.13,
+          -452.143
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          42.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -45214.27,
+          -119546.4,
+          1513.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          42.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1553758942",
+      "name": "南区3#B",
+      "nameEn": "Yantian 106m High-Rise (1553758942)",
+      "file": "landmarks/yantian-lm-1553758942.glb",
+      "wgs84": {
+        "lon": 114.225137,
+        "lat": 22.554085,
+        "baseAltM": 14.89
+      },
+      "threejs": {
+        "positionM": [
+          -1168.722,
+          14.89,
+          433.539
+        ],
+        "rotationYDeg": 42.11,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1168.722,
+          14.89,
+          433.539
+        ],
+        "worldEnuPositionM": [
+          -1168.722,
+          14.89,
+          -433.539
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -42.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -43353.87,
+          -116872.22,
+          1489.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -42.11,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156574",
+      "name": "盐田106米超高层地标 (1253156574)",
+      "nameEn": "Yantian 106m High-Rise (1253156574)",
+      "file": "landmarks/yantian-lm-1253156574.glb",
+      "wgs84": {
+        "lon": 114.25646,
+        "lat": 22.58913,
+        "baseAltM": 10.2
+      },
+      "threejs": {
+        "positionM": [
+          2052.952,
+          10.2,
+          -3447.27
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2052.952,
+          10.2,
+          -3447.27
+        ],
+        "worldEnuPositionM": [
+          2052.952,
+          10.2,
+          3447.27
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          344726.97,
+          205295.21,
+          1020.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140988",
+      "name": "盐田106米超高层地标 (1412140988)",
+      "nameEn": "Yantian 106m High-Rise (1412140988)",
+      "file": "landmarks/yantian-lm-1412140988.glb",
+      "wgs84": {
+        "lon": 114.245842,
+        "lat": 22.591909,
+        "baseAltM": 22.93
+      },
+      "threejs": {
+        "positionM": [
+          960.856,
+          22.93,
+          -3755.01
+        ],
+        "rotationYDeg": -35.28,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -960.856,
+          22.93,
+          -3755.01
+        ],
+        "worldEnuPositionM": [
+          960.856,
+          22.93,
+          3755.01
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          35.28,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          375501.03,
+          96085.56,
+          2293.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          35.28,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1245285497",
+      "name": "盐田106米超高层地标 (1245285497)",
+      "nameEn": "Yantian 106m High-Rise (1245285497)",
+      "file": "landmarks/yantian-lm-1245285497.glb",
+      "wgs84": {
+        "lon": 114.226327,
+        "lat": 22.552627,
+        "baseAltM": 11.97
+      },
+      "threejs": {
+        "positionM": [
+          -1046.327,
+          11.97,
+          594.995
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1046.327,
+          11.97,
+          594.995
+        ],
+        "worldEnuPositionM": [
+          -1046.327,
+          11.97,
+          -594.995
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -59499.45,
+          -104632.67,
+          1197.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1245285495",
+      "name": "盐田106米超高层地标 (1245285495)",
+      "nameEn": "Yantian 106m High-Rise (1245285495)",
+      "file": "landmarks/yantian-lm-1245285495.glb",
+      "wgs84": {
+        "lon": 114.226504,
+        "lat": 22.552183,
+        "baseAltM": 11.41
+      },
+      "threejs": {
+        "positionM": [
+          -1028.122,
+          11.41,
+          644.162
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1028.122,
+          11.41,
+          644.162
+        ],
+        "worldEnuPositionM": [
+          -1028.122,
+          11.41,
+          -644.162
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -64416.22,
+          -102812.17,
+          1141.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1245285496",
+      "name": "盐田106米超高层地标 (1245285496)",
+      "nameEn": "Yantian 106m High-Rise (1245285496)",
+      "file": "landmarks/yantian-lm-1245285496.glb",
+      "wgs84": {
+        "lon": 114.226461,
+        "lat": 22.551737,
+        "baseAltM": 11.21
+      },
+      "threejs": {
+        "positionM": [
+          -1032.544,
+          11.21,
+          693.551
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1032.544,
+          11.21,
+          693.551
+        ],
+        "worldEnuPositionM": [
+          -1032.544,
+          11.21,
+          -693.551
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -69355.12,
+          -103254.44,
+          1121.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156573",
+      "name": "盐田106米超高层地标 (1253156573)",
+      "nameEn": "Yantian 106m High-Rise (1253156573)",
+      "file": "landmarks/yantian-lm-1253156573.glb",
+      "wgs84": {
+        "lon": 114.255755,
+        "lat": 22.588936,
+        "baseAltM": 11.57
+      },
+      "threejs": {
+        "positionM": [
+          1980.441,
+          11.57,
+          -3425.787
+        ],
+        "rotationYDeg": -29.55,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1980.441,
+          11.57,
+          -3425.787
+        ],
+        "worldEnuPositionM": [
+          1980.441,
+          11.57,
+          3425.787
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          29.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          342578.66,
+          198044.05,
+          1157.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          29.55,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156575",
+      "name": "盐田106米超高层地标 (1253156575)",
+      "nameEn": "Yantian 106m High-Rise (1253156575)",
+      "file": "landmarks/yantian-lm-1253156575.glb",
+      "wgs84": {
+        "lon": 114.256869,
+        "lat": 22.58863,
+        "baseAltM": 10.56
+      },
+      "threejs": {
+        "positionM": [
+          2095.019,
+          10.56,
+          -3391.901
+        ],
+        "rotationYDeg": 153.9,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2095.019,
+          10.56,
+          -3391.901
+        ],
+        "worldEnuPositionM": [
+          2095.019,
+          10.56,
+          3391.901
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -153.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          339190.08,
+          209501.91,
+          1056.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -153.9,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1428934887",
+      "name": "1栋",
+      "nameEn": "Block 1",
+      "file": "landmarks/yantian-lm-1428934887.glb",
+      "wgs84": {
+        "lon": 114.261473,
+        "lat": 22.588363,
+        "baseAltM": 6.72
+      },
+      "threejs": {
+        "positionM": [
+          2568.556,
+          6.72,
+          -3362.334
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2568.556,
+          6.72,
+          -3362.334
+        ],
+        "worldEnuPositionM": [
+          2568.556,
+          6.72,
+          3362.334
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          336233.38,
+          256855.57,
+          672.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554166638",
+      "name": "1号楼",
+      "nameEn": "Block 1",
+      "file": "landmarks/yantian-lm-1554166638.glb",
+      "wgs84": {
+        "lon": 114.229985,
+        "lat": 22.555791,
+        "baseAltM": 11.13
+      },
+      "threejs": {
+        "positionM": [
+          -670.089,
+          11.13,
+          244.62
+        ],
+        "rotationYDeg": 196.49,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          670.089,
+          11.13,
+          244.62
+        ],
+        "worldEnuPositionM": [
+          -670.089,
+          11.13,
+          -244.62
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -196.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -24461.99,
+          -67008.93,
+          1113.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -196.49,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554166640",
+      "name": "3号楼",
+      "nameEn": "Block 3",
+      "file": "landmarks/yantian-lm-1554166640.glb",
+      "wgs84": {
+        "lon": 114.230312,
+        "lat": 22.556347,
+        "baseAltM": 11.3
+      },
+      "threejs": {
+        "positionM": [
+          -636.456,
+          11.3,
+          183.05
+        ],
+        "rotationYDeg": 196.69,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          636.456,
+          11.3,
+          183.05
+        ],
+        "worldEnuPositionM": [
+          -636.456,
+          11.3,
+          -183.05
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -196.69,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -18304.97,
+          -63645.63,
+          1130.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -196.69,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554166639",
+      "name": "2号楼",
+      "nameEn": "Block 2",
+      "file": "landmarks/yantian-lm-1554166639.glb",
+      "wgs84": {
+        "lon": 114.230431,
+        "lat": 22.555965,
+        "baseAltM": 11.26
+      },
+      "threejs": {
+        "positionM": [
+          -624.217,
+          11.26,
+          225.352
+        ],
+        "rotationYDeg": 196.69,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          624.217,
+          11.26,
+          225.352
+        ],
+        "worldEnuPositionM": [
+          -624.217,
+          11.26,
+          -225.352
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -196.69,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -22535.16,
+          -62421.67,
+          1126.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -196.69,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156586",
+      "name": "1栋",
+      "nameEn": "Block 1",
+      "file": "landmarks/yantian-lm-1253156586.glb",
+      "wgs84": {
+        "lon": 114.254969,
+        "lat": 22.589604,
+        "baseAltM": 12.04
+      },
+      "threejs": {
+        "positionM": [
+          1899.598,
+          12.04,
+          -3499.759
+        ],
+        "rotationYDeg": 143.41,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1899.598,
+          12.04,
+          -3499.759
+        ],
+        "worldEnuPositionM": [
+          1899.598,
+          12.04,
+          3499.759
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -143.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          349975.95,
+          189959.78,
+          1204.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -143.41,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1428934890",
+      "name": "3栋",
+      "nameEn": "Block 3",
+      "file": "landmarks/yantian-lm-1428934890.glb",
+      "wgs84": {
+        "lon": 114.259894,
+        "lat": 22.588209,
+        "baseAltM": 8.1
+      },
+      "threejs": {
+        "positionM": [
+          2406.15,
+          8.1,
+          -3345.28
+        ],
+        "rotationYDeg": 154.44,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2406.15,
+          8.1,
+          -3345.28
+        ],
+        "worldEnuPositionM": [
+          2406.15,
+          8.1,
+          3345.28
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -154.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          334528.02,
+          240615.04,
+          810.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -154.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1262055332",
+      "name": "南区2#",
+      "nameEn": "Yantian 102m High-Rise (1262055332)",
+      "file": "landmarks/yantian-lm-1262055332.glb",
+      "wgs84": {
+        "lon": 114.224868,
+        "lat": 22.55439,
+        "baseAltM": 15.52
+      },
+      "threejs": {
+        "positionM": [
+          -1196.39,
+          15.52,
+          399.764
+        ],
+        "rotationYDeg": 40.84,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1196.39,
+          15.52,
+          399.764
+        ],
+        "worldEnuPositionM": [
+          -1196.39,
+          15.52,
+          -399.764
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -40.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -39976.37,
+          -119638.97,
+          1552.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -40.84,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1428934888",
+      "name": "2A栋",
+      "nameEn": "Block 2A",
+      "file": "landmarks/yantian-lm-1428934888.glb",
+      "wgs84": {
+        "lon": 114.261388,
+        "lat": 22.587784,
+        "baseAltM": 7.24
+      },
+      "threejs": {
+        "positionM": [
+          2559.813,
+          7.24,
+          -3298.217
+        ],
+        "rotationYDeg": 141.68,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2559.813,
+          7.24,
+          -3298.217
+        ],
+        "worldEnuPositionM": [
+          2559.813,
+          7.24,
+          3298.217
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -141.68,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          329821.66,
+          255981.32,
+          724.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -141.68,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1413206496",
+      "name": "4栋",
+      "nameEn": "Block 4",
+      "file": "landmarks/yantian-lm-1413206496.glb",
+      "wgs84": {
+        "lon": 114.235604,
+        "lat": 22.592066,
+        "baseAltM": 90.8
+      },
+      "threejs": {
+        "positionM": [
+          -92.157,
+          90.8,
+          -3772.396
+        ],
+        "rotationYDeg": 158.81,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          92.157,
+          90.8,
+          -3772.396
+        ],
+        "worldEnuPositionM": [
+          -92.157,
+          90.8,
+          3772.396
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -158.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          377239.61,
+          -9215.66,
+          9080.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -158.81,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1428934889",
+      "name": "2B栋",
+      "nameEn": "Block 2B",
+      "file": "landmarks/yantian-lm-1428934889.glb",
+      "wgs84": {
+        "lon": 114.261112,
+        "lat": 22.587317,
+        "baseAltM": 7.92
+      },
+      "threejs": {
+        "positionM": [
+          2531.426,
+          7.92,
+          -3246.502
+        ],
+        "rotationYDeg": -61.3,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2531.426,
+          7.92,
+          -3246.502
+        ],
+        "worldEnuPositionM": [
+          2531.426,
+          7.92,
+          3246.502
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          61.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          324650.2,
+          253142.57,
+          792.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          61.3,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1553758939",
+      "name": "南区1#A",
+      "nameEn": "Yantian 102m High-Rise (1553758939)",
+      "file": "landmarks/yantian-lm-1553758939.glb",
+      "wgs84": {
+        "lon": 114.224039,
+        "lat": 22.553747,
+        "baseAltM": 15.88
+      },
+      "threejs": {
+        "positionM": [
+          -1281.655,
+          15.88,
+          470.968
+        ],
+        "rotationYDeg": 132.51,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1281.655,
+          15.88,
+          470.968
+        ],
+        "worldEnuPositionM": [
+          -1281.655,
+          15.88,
+          -470.968
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -132.51,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -47096.81,
+          -128165.51,
+          1588.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -132.51,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1553758940",
+      "name": "南区1#B",
+      "nameEn": "Yantian 102m High-Rise (1553758940)",
+      "file": "landmarks/yantian-lm-1553758940.glb",
+      "wgs84": {
+        "lon": 114.22426,
+        "lat": 22.55392,
+        "baseAltM": 15.89
+      },
+      "threejs": {
+        "positionM": [
+          -1258.925,
+          15.89,
+          451.81
+        ],
+        "rotationYDeg": 131.95,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1258.925,
+          15.89,
+          451.81
+        ],
+        "worldEnuPositionM": [
+          -1258.925,
+          15.89,
+          -451.81
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -131.95,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -45181.05,
+          -125892.45,
+          1589.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -131.95,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1413206495",
+      "name": "3栋",
+      "nameEn": "Block 3",
+      "file": "landmarks/yantian-lm-1413206495.glb",
+      "wgs84": {
+        "lon": 114.236008,
+        "lat": 22.5922,
+        "baseAltM": 83.06
+      },
+      "threejs": {
+        "positionM": [
+          -50.604,
+          83.06,
+          -3787.235
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          50.604,
+          83.06,
+          -3787.235
+        ],
+        "worldEnuPositionM": [
+          -50.604,
+          83.06,
+          3787.235
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          378723.5,
+          -5060.38,
+          8306.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1413206497",
+      "name": "2栋",
+      "nameEn": "Block 2",
+      "file": "landmarks/yantian-lm-1413206497.glb",
+      "wgs84": {
+        "lon": 114.236386,
+        "lat": 22.591974,
+        "baseAltM": 80.7
+      },
+      "threejs": {
+        "positionM": [
+          -11.725,
+          80.7,
+          -3762.208
+        ],
+        "rotationYDeg": -47.38,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          11.725,
+          80.7,
+          -3762.208
+        ],
+        "worldEnuPositionM": [
+          -11.725,
+          80.7,
+          3762.208
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          47.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          376220.82,
+          -1172.53,
+          8070.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          47.38,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554166627",
+      "name": "盐田102米超高层地标 (1554166627)",
+      "nameEn": "Yantian 102m High-Rise (1554166627)",
+      "file": "landmarks/yantian-lm-1554166627.glb",
+      "wgs84": {
+        "lon": 114.238768,
+        "lat": 22.558668,
+        "baseAltM": 3.53
+      },
+      "threejs": {
+        "positionM": [
+          233.271,
+          3.53,
+          -73.973
+        ],
+        "rotationYDeg": 46.69,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -233.271,
+          3.53,
+          -73.973
+        ],
+        "worldEnuPositionM": [
+          233.271,
+          3.53,
+          73.973
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -46.69,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          7397.29,
+          23327.13,
+          353.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -46.69,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156558",
+      "name": "盐田102米超高层地标 (1253156558)",
+      "nameEn": "Yantian 102m High-Rise (1253156558)",
+      "file": "landmarks/yantian-lm-1253156558.glb",
+      "wgs84": {
+        "lon": 114.258489,
+        "lat": 22.588165,
+        "baseAltM": 9.63
+      },
+      "threejs": {
+        "positionM": [
+          2261.641,
+          9.63,
+          -3340.408
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2261.641,
+          9.63,
+          -3340.408
+        ],
+        "worldEnuPositionM": [
+          2261.641,
+          9.63,
+          3340.408
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          334040.77,
+          226164.15,
+          963.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554038976",
+      "name": "盐田102米超高层地标 (1554038976)",
+      "nameEn": "Yantian 102m High-Rise (1554038976)",
+      "file": "landmarks/yantian-lm-1554038976.glb",
+      "wgs84": {
+        "lon": 114.224122,
+        "lat": 22.552532,
+        "baseAltM": 14.23
+      },
+      "threejs": {
+        "positionM": [
+          -1273.118,
+          14.23,
+          605.515
+        ],
+        "rotationYDeg": -41.92,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1273.118,
+          14.23,
+          605.515
+        ],
+        "worldEnuPositionM": [
+          -1273.118,
+          14.23,
+          -605.515
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          41.92,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -60551.46,
+          -127311.83,
+          1423.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          41.92,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140962",
+      "name": "盐田102米超高层地标 (1412140962)",
+      "nameEn": "Yantian 102m High-Rise (1412140962)",
+      "file": "landmarks/yantian-lm-1412140962.glb",
+      "wgs84": {
+        "lon": 114.243764,
+        "lat": 22.594154,
+        "baseAltM": 26.84
+      },
+      "threejs": {
+        "positionM": [
+          747.126,
+          26.84,
+          -4003.617
+        ],
+        "rotationYDeg": 40.95,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -747.126,
+          26.84,
+          -4003.617
+        ],
+        "worldEnuPositionM": [
+          747.126,
+          26.84,
+          4003.617
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -40.95,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          400361.68,
+          74712.65,
+          2684.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -40.95,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156554",
+      "name": "盐田102米超高层地标 (1253156554)",
+      "nameEn": "Yantian 102m High-Rise (1253156554)",
+      "file": "landmarks/yantian-lm-1253156554.glb",
+      "wgs84": {
+        "lon": 114.258865,
+        "lat": 22.589483,
+        "baseAltM": 7.44
+      },
+      "threejs": {
+        "positionM": [
+          2300.314,
+          7.44,
+          -3486.36
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2300.314,
+          7.44,
+          -3486.36
+        ],
+        "worldEnuPositionM": [
+          2300.314,
+          7.44,
+          3486.36
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          348636.02,
+          230031.43,
+          744.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156555",
+      "name": "盐田102米超高层地标 (1253156555)",
+      "nameEn": "Yantian 102m High-Rise (1253156555)",
+      "file": "landmarks/yantian-lm-1253156555.glb",
+      "wgs84": {
+        "lon": 114.259578,
+        "lat": 22.589201,
+        "baseAltM": 7.23
+      },
+      "threejs": {
+        "positionM": [
+          2373.649,
+          7.23,
+          -3455.132
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2373.649,
+          7.23,
+          -3455.132
+        ],
+        "worldEnuPositionM": [
+          2373.649,
+          7.23,
+          3455.132
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          345513.21,
+          237364.87,
+          723.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156560",
+      "name": "盐田102米超高层地标 (1253156560)",
+      "nameEn": "Yantian 102m High-Rise (1253156560)",
+      "file": "landmarks/yantian-lm-1253156560.glb",
+      "wgs84": {
+        "lon": 114.258081,
+        "lat": 22.588781,
+        "baseAltM": 8.99
+      },
+      "threejs": {
+        "positionM": [
+          2219.677,
+          8.99,
+          -3408.622
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2219.677,
+          8.99,
+          -3408.622
+        ],
+        "worldEnuPositionM": [
+          2219.677,
+          8.99,
+          3408.622
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          340862.22,
+          221967.73,
+          899.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156559",
+      "name": "盐田102米超高层地标 (1253156559)",
+      "nameEn": "Yantian 102m High-Rise (1253156559)",
+      "file": "landmarks/yantian-lm-1253156559.glb",
+      "wgs84": {
+        "lon": 114.257864,
+        "lat": 22.588376,
+        "baseAltM": 9.95
+      },
+      "threejs": {
+        "positionM": [
+          2197.358,
+          9.95,
+          -3363.773
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2197.358,
+          9.95,
+          -3363.773
+        ],
+        "worldEnuPositionM": [
+          2197.358,
+          9.95,
+          3363.773
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          336377.34,
+          219735.81,
+          995.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1275164673",
+      "name": "盐田102米超高层地标 (1275164673)",
+      "nameEn": "Yantian 102m High-Rise (1275164673)",
+      "file": "landmarks/yantian-lm-1275164673.glb",
+      "wgs84": {
+        "lon": 114.259193,
+        "lat": 22.588577,
+        "baseAltM": 8.26
+      },
+      "threejs": {
+        "positionM": [
+          2334.05,
+          8.26,
+          -3386.032
+        ],
+        "rotationYDeg": 154.44,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2334.05,
+          8.26,
+          -3386.032
+        ],
+        "worldEnuPositionM": [
+          2334.05,
+          8.26,
+          3386.032
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -154.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          338603.17,
+          233405.02,
+          826.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -154.44,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1554038975",
+      "name": "盐田102米超高层地标 (1554038975)",
+      "nameEn": "Yantian 102m High-Rise (1554038975)",
+      "file": "landmarks/yantian-lm-1554038975.glb",
+      "wgs84": {
+        "lon": 114.223849,
+        "lat": 22.55265,
+        "baseAltM": 14.45
+      },
+      "threejs": {
+        "positionM": [
+          -1301.197,
+          14.45,
+          592.448
+        ],
+        "rotationYDeg": 45.6,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1301.197,
+          14.45,
+          592.448
+        ],
+        "worldEnuPositionM": [
+          -1301.197,
+          14.45,
+          -592.448
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -45.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -59244.76,
+          -130119.72,
+          1445.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -45.6,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156569",
+      "name": "盐田102米超高层地标 (1253156569)",
+      "nameEn": "Yantian 102m High-Rise (1253156569)",
+      "file": "landmarks/yantian-lm-1253156569.glb",
+      "wgs84": {
+        "lon": 114.254375,
+        "lat": 22.588593,
+        "baseAltM": 14.07
+      },
+      "threejs": {
+        "positionM": [
+          1838.503,
+          14.07,
+          -3387.804
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1838.503,
+          14.07,
+          -3387.804
+        ],
+        "worldEnuPositionM": [
+          1838.503,
+          14.07,
+          3387.804
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          338780.35,
+          183850.29,
+          1407.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156572",
+      "name": "盐田102米超高层地标 (1253156572)",
+      "nameEn": "Yantian 102m High-Rise (1253156572)",
+      "file": "landmarks/yantian-lm-1253156572.glb",
+      "wgs84": {
+        "lon": 114.254909,
+        "lat": 22.588489,
+        "baseAltM": 13.52
+      },
+      "threejs": {
+        "positionM": [
+          1893.427,
+          13.52,
+          -3376.287
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1893.427,
+          13.52,
+          -3376.287
+        ],
+        "worldEnuPositionM": [
+          1893.427,
+          13.52,
+          3376.287
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          337628.68,
+          189342.66,
+          1352.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156576",
+      "name": "盐田102米超高层地标 (1253156576)",
+      "nameEn": "Yantian 102m High-Rise (1253156576)",
+      "file": "landmarks/yantian-lm-1253156576.glb",
+      "wgs84": {
+        "lon": 114.257084,
+        "lat": 22.587352,
+        "baseAltM": 12.41
+      },
+      "threejs": {
+        "positionM": [
+          2117.133,
+          12.41,
+          -3250.378
+        ],
+        "rotationYDeg": 80.48,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2117.133,
+          12.41,
+          -3250.378
+        ],
+        "worldEnuPositionM": [
+          2117.133,
+          12.41,
+          3250.378
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -80.48,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          325037.78,
+          211713.26,
+          1241.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -80.48,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156577",
+      "name": "盐田102米超高层地标 (1253156577)",
+      "nameEn": "Yantian 102m High-Rise (1253156577)",
+      "file": "landmarks/yantian-lm-1253156577.glb",
+      "wgs84": {
+        "lon": 114.257414,
+        "lat": 22.587736,
+        "baseAltM": 11.5
+      },
+      "threejs": {
+        "positionM": [
+          2151.074,
+          11.5,
+          -3292.901
+        ],
+        "rotationYDeg": -9.59,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2151.074,
+          11.5,
+          -3292.901
+        ],
+        "worldEnuPositionM": [
+          2151.074,
+          11.5,
+          3292.901
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          9.59,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          329290.12,
+          215107.42,
+          1150.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          9.59,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156579",
+      "name": "盐田102米超高层地标 (1253156579)",
+      "nameEn": "Yantian 102m High-Rise (1253156579)",
+      "file": "landmarks/yantian-lm-1253156579.glb",
+      "wgs84": {
+        "lon": 114.258173,
+        "lat": 22.587052,
+        "baseAltM": 11.16
+      },
+      "threejs": {
+        "positionM": [
+          2229.14,
+          11.16,
+          -3217.156
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2229.14,
+          11.16,
+          -3217.156
+        ],
+        "worldEnuPositionM": [
+          2229.14,
+          11.16,
+          3217.156
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          321715.65,
+          222913.98,
+          1116.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156580",
+      "name": "盐田102米超高层地标 (1253156580)",
+      "nameEn": "Yantian 102m High-Rise (1253156580)",
+      "file": "landmarks/yantian-lm-1253156580.glb",
+      "wgs84": {
+        "lon": 114.258447,
+        "lat": 22.587443,
+        "baseAltM": 10.57
+      },
+      "threejs": {
+        "positionM": [
+          2257.322,
+          10.57,
+          -3260.455
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2257.322,
+          10.57,
+          -3260.455
+        ],
+        "worldEnuPositionM": [
+          2257.322,
+          10.57,
+          3260.455
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          326045.5,
+          225732.16,
+          1057.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1253156578",
+      "name": "盐田102米超高层地标 (1253156578)",
+      "nameEn": "Yantian 102m High-Rise (1253156578)",
+      "file": "landmarks/yantian-lm-1253156578.glb",
+      "wgs84": {
+        "lon": 114.257943,
+        "lat": 22.587619,
+        "baseAltM": 10.99
+      },
+      "threejs": {
+        "positionM": [
+          2205.484,
+          10.99,
+          -3279.945
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2205.484,
+          10.99,
+          -3279.945
+        ],
+        "worldEnuPositionM": [
+          2205.484,
+          10.99,
+          3279.945
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          327994.48,
+          220548.36,
+          1099.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140945",
+      "name": "1栋H座",
+      "nameEn": "Yantian Urban Landmark (1412140945)",
+      "file": "landmarks/yantian-lm-1412140945.glb",
+      "wgs84": {
+        "lon": 114.243101,
+        "lat": 22.591475,
+        "baseAltM": 37.52
+      },
+      "threejs": {
+        "positionM": [
+          678.935,
+          37.52,
+          -3706.95
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -678.935,
+          37.52,
+          -3706.95
+        ],
+        "worldEnuPositionM": [
+          678.935,
+          37.52,
+          3706.95
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          370695.0,
+          67893.47,
+          3752.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140947",
+      "name": "1栋E座",
+      "nameEn": "Yantian Urban Landmark (1412140947)",
+      "file": "landmarks/yantian-lm-1412140947.glb",
+      "wgs84": {
+        "lon": 114.241979,
+        "lat": 22.592437,
+        "baseAltM": 37.32
+      },
+      "threejs": {
+        "positionM": [
+          563.533,
+          37.32,
+          -3813.48
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -563.533,
+          37.32,
+          -3813.48
+        ],
+        "worldEnuPositionM": [
+          563.533,
+          37.32,
+          3813.48
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          381347.99,
+          56353.33,
+          3732.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140948",
+      "name": "2栋A座",
+      "nameEn": "Yantian Urban Landmark (1412140948)",
+      "file": "landmarks/yantian-lm-1412140948.glb",
+      "wgs84": {
+        "lon": 114.242337,
+        "lat": 22.592813,
+        "baseAltM": 34.94
+      },
+      "threejs": {
+        "positionM": [
+          600.355,
+          34.94,
+          -3855.117
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -600.355,
+          34.94,
+          -3855.117
+        ],
+        "worldEnuPositionM": [
+          600.355,
+          34.94,
+          3855.117
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          385511.73,
+          60035.48,
+          3494.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140949",
+      "name": "2栋B座",
+      "nameEn": "Yantian Urban Landmark (1412140949)",
+      "file": "landmarks/yantian-lm-1412140949.glb",
+      "wgs84": {
+        "lon": 114.2427,
+        "lat": 22.593195,
+        "baseAltM": 32.55
+      },
+      "threejs": {
+        "positionM": [
+          637.691,
+          32.55,
+          -3897.419
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -637.691,
+          32.55,
+          -3897.419
+        ],
+        "worldEnuPositionM": [
+          637.691,
+          32.55,
+          3897.419
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          389741.92,
+          63769.05,
+          3255.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1412140956",
+      "name": "1栋G座",
+      "nameEn": "Yantian Urban Landmark (1412140956)",
+      "file": "landmarks/yantian-lm-1412140956.glb",
+      "wgs84": {
+        "lon": 114.242758,
+        "lat": 22.591842,
+        "baseAltM": 37.57
+      },
+      "threejs": {
+        "positionM": [
+          643.656,
+          37.57,
+          -3747.591
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -643.656,
+          37.57,
+          -3747.591
+        ],
+        "worldEnuPositionM": [
+          643.656,
+          37.57,
+          3747.591
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          374759.08,
+          64365.6,
+          3757.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1077381820",
+      "name": "望基湖停车场盖板",
+      "nameEn": "Yantian Urban Landmark (1077381820)",
+      "file": "landmarks/yantian-lm-1077381820.glb",
+      "wgs84": {
+        "lon": 114.239862,
+        "lat": 22.582055,
+        "baseAltM": 60.03
+      },
+      "threejs": {
+        "positionM": [
+          345.793,
+          60.03,
+          -2663.799
+        ],
+        "rotationYDeg": -174.61,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -345.793,
+          60.03,
+          -2663.799
+        ],
+        "worldEnuPositionM": [
+          345.793,
+          60.03,
+          2663.799
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          174.61,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          266379.93,
+          34579.28,
+          6003.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          174.61,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1415639392",
+      "name": "西坑停车场",
+      "nameEn": "Xikeng Depot",
+      "file": "landmarks/yantian-lm-1415639392.glb",
+      "wgs84": {
+        "lon": 114.224132,
+        "lat": 22.620648,
+        "baseAltM": 108.37
+      },
+      "threejs": {
+        "positionM": [
+          -1272.09,
+          108.37,
+          -6937.506
+        ],
+        "rotationYDeg": 38.58,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1272.09,
+          108.37,
+          -6937.506
+        ],
+        "worldEnuPositionM": [
+          -1272.09,
+          108.37,
+          6937.506
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -38.58,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          693750.58,
+          -127208.98,
+          10837.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -38.58,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1194927544",
+      "name": "华大时空中心",
+      "nameEn": "Yantian Urban Landmark (1194927544)",
+      "file": "landmarks/yantian-lm-1194927544.glb",
+      "wgs84": {
+        "lon": 114.310119,
+        "lat": 22.606391,
+        "baseAltM": 47.74
+      },
+      "threejs": {
+        "positionM": [
+          7571.958,
+          47.74,
+          -5358.716
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -7571.958,
+          47.74,
+          -5358.716
+        ],
+        "worldEnuPositionM": [
+          7571.958,
+          47.74,
+          5358.716
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          535871.6,
+          757195.79,
+          4774.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-17218326",
+      "name": "百富新现代物流园",
+      "nameEn": "Yantian Urban Landmark (17218326)",
+      "file": "landmarks/yantian-lm-17218326.glb",
+      "wgs84": {
+        "lon": 114.251377,
+        "lat": 22.58264,
+        "baseAltM": 65.68
+      },
+      "threejs": {
+        "positionM": [
+          1530.149,
+          65.68,
+          -2728.581
+        ],
+        "rotationYDeg": -42.96,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1530.149,
+          65.68,
+          -2728.581
+        ],
+        "worldEnuPositionM": [
+          1530.149,
+          65.68,
+          2728.581
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          42.96,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          272858.1,
+          153014.87,
+          6568.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          42.96,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1159116841",
+      "name": "安良站",
+      "nameEn": "Anliang Station",
+      "file": "landmarks/yantian-lm-1159116841.glb",
+      "wgs84": {
+        "lon": 114.215003,
+        "lat": 22.630308,
+        "baseAltM": 78.05
+      },
+      "threejs": {
+        "positionM": [
+          -2211.038,
+          78.05,
+          -8007.234
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          2211.038,
+          78.05,
+          -8007.234
+        ],
+        "worldEnuPositionM": [
+          -2211.038,
+          78.05,
+          8007.234
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          800723.35,
+          -221103.76,
+          7805.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1317133876",
+      "name": "大梅沙万枫",
+      "nameEn": "Yantian Urban Landmark (1317133876)",
+      "file": "landmarks/yantian-lm-1317133876.glb",
+      "wgs84": {
+        "lon": 114.302449,
+        "lat": 22.598993,
+        "baseAltM": 4.96
+      },
+      "threejs": {
+        "positionM": [
+          6783.073,
+          4.96,
+          -4539.477
+        ],
+        "rotationYDeg": 42.54,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -6783.073,
+          4.96,
+          -4539.477
+        ],
+        "worldEnuPositionM": [
+          6783.073,
+          4.96,
+          4539.477
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -42.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          453947.73,
+          678307.3,
+          496.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -42.54,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-652469472",
+      "name": "水上大剧院",
+      "nameEn": "Yantian Urban Landmark (652469472)",
+      "file": "landmarks/yantian-lm-652469472.glb",
+      "wgs84": {
+        "lon": 114.30158,
+        "lat": 22.608353,
+        "baseAltM": 38.63
+      },
+      "threejs": {
+        "positionM": [
+          6693.694,
+          38.63,
+          -5575.984
+        ],
+        "rotationYDeg": 171.04,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -6693.694,
+          38.63,
+          -5575.984
+        ],
+        "worldEnuPositionM": [
+          6693.694,
+          38.63,
+          5575.984
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -171.04,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          557598.37,
+          669369.35,
+          3863.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -171.04,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250828532",
+      "name": "腾邦物流园",
+      "nameEn": "Yantian Urban Landmark (1250828532)",
+      "file": "landmarks/yantian-lm-1250828532.glb",
+      "wgs84": {
+        "lon": 114.247546,
+        "lat": 22.586246,
+        "baseAltM": 31.86
+      },
+      "threejs": {
+        "positionM": [
+          1136.118,
+          31.86,
+          -3127.902
+        ],
+        "rotationYDeg": -51.2,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1136.118,
+          31.86,
+          -3127.902
+        ],
+        "worldEnuPositionM": [
+          1136.118,
+          31.86,
+          3127.902
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          51.2,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          312790.17,
+          113611.77,
+          3186.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          51.2,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1135957346",
+      "name": "人人乐(金港店)",
+      "nameEn": "Yantian Urban Landmark (1135957346)",
+      "file": "landmarks/yantian-lm-1135957346.glb",
+      "wgs84": {
+        "lon": 114.249868,
+        "lat": 22.591778,
+        "baseAltM": 13.65
+      },
+      "threejs": {
+        "positionM": [
+          1374.943,
+          13.65,
+          -3740.504
+        ],
+        "rotationYDeg": 131.06,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1374.943,
+          13.65,
+          -3740.504
+        ],
+        "worldEnuPositionM": [
+          1374.943,
+          13.65,
+          3740.504
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -131.06,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          374050.36,
+          137494.31,
+          1365.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -131.06,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1159116842",
+      "name": "园山西坑站",
+      "nameEn": "Yuanshan Xikeng Station",
+      "file": "landmarks/yantian-lm-1159116842.glb",
+      "wgs84": {
+        "lon": 114.219742,
+        "lat": 22.619417,
+        "baseAltM": 95.15
+      },
+      "threejs": {
+        "positionM": [
+          -1723.616,
+          95.15,
+          -6801.187
+        ],
+        "rotationYDeg": 43.35,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1723.616,
+          95.15,
+          -6801.187
+        ],
+        "worldEnuPositionM": [
+          -1723.616,
+          95.15,
+          6801.187
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -43.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          680118.75,
+          -172361.58,
+          9515.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -43.35,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-564219274",
+      "name": "壹海道",
+      "nameEn": "One City Boulevard",
+      "file": "landmarks/yantian-lm-564219274.glb",
+      "wgs84": {
+        "lon": 114.234403,
+        "lat": 22.557653,
+        "baseAltM": 7.24
+      },
+      "threejs": {
+        "positionM": [
+          -215.683,
+          7.24,
+          38.426
+        ],
+        "rotationYDeg": 36.86,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          215.683,
+          7.24,
+          38.426
+        ],
+        "worldEnuPositionM": [
+          -215.683,
+          7.24,
+          -38.426
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -36.86,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -3842.6,
+          -21568.34,
+          724.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -36.86,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250828531",
+      "name": "中天元物流",
+      "nameEn": "Yantian Urban Landmark (1250828531)",
+      "file": "landmarks/yantian-lm-1250828531.glb",
+      "wgs84": {
+        "lon": 114.248639,
+        "lat": 22.585725,
+        "baseAltM": 44.66
+      },
+      "threejs": {
+        "positionM": [
+          1248.536,
+          44.66,
+          -3070.207
+        ],
+        "rotationYDeg": -58.27,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1248.536,
+          44.66,
+          -3070.207
+        ],
+        "worldEnuPositionM": [
+          1248.536,
+          44.66,
+          3070.207
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          58.27,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          307020.73,
+          124853.63,
+          4466.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          58.27,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250828529",
+      "name": "中远盐田港有限公司",
+      "nameEn": "Yantian Urban Landmark (1250828529)",
+      "file": "landmarks/yantian-lm-1250828529.glb",
+      "wgs84": {
+        "lon": 114.250691,
+        "lat": 22.587085,
+        "baseAltM": 25.43
+      },
+      "threejs": {
+        "positionM": [
+          1459.591,
+          25.43,
+          -3220.811
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1459.591,
+          25.43,
+          -3220.811
+        ],
+        "worldEnuPositionM": [
+          1459.591,
+          25.43,
+          3220.811
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          322081.08,
+          145959.13,
+          2543.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-17218328",
+      "name": "万纬有信达深圳盐田冷链园区",
+      "nameEn": "Yantian Urban Landmark (17218328)",
+      "file": "landmarks/yantian-lm-17218328.glb",
+      "wgs84": {
+        "lon": 114.246331,
+        "lat": 22.58501,
+        "baseAltM": 35.19
+      },
+      "threejs": {
+        "positionM": [
+          1011.151,
+          35.19,
+          -2991.03
+        ],
+        "rotationYDeg": -156.62,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1011.151,
+          35.19,
+          -2991.03
+        ],
+        "worldEnuPositionM": [
+          1011.151,
+          35.19,
+          2991.03
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          156.62,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          299102.97,
+          101115.09,
+          3519.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          156.62,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1159116839",
+      "name": "大康站",
+      "nameEn": "Dakang Station",
+      "file": "landmarks/yantian-lm-1159116839.glb",
+      "wgs84": {
+        "lon": 114.224414,
+        "lat": 22.641908,
+        "baseAltM": 67.72
+      },
+      "threejs": {
+        "positionM": [
+          -1243.085,
+          67.72,
+          -9291.793
+        ],
+        "rotationYDeg": -10.72,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          1243.085,
+          67.72,
+          -9291.793
+        ],
+        "worldEnuPositionM": [
+          -1243.085,
+          67.72,
+          9291.793
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          10.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          929179.28,
+          -124308.51,
+          6772.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          10.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250828522",
+      "name": "盐田精品建筑 (1250828522)",
+      "nameEn": "Yantian Urban Landmark (1250828522)",
+      "file": "landmarks/yantian-lm-1250828522.glb",
+      "wgs84": {
+        "lon": 114.254643,
+        "lat": 22.583898,
+        "baseAltM": 31.82
+      },
+      "threejs": {
+        "positionM": [
+          1866.068,
+          31.82,
+          -2867.889
+        ],
+        "rotationYDeg": 12.87,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1866.068,
+          31.82,
+          -2867.889
+        ],
+        "worldEnuPositionM": [
+          1866.068,
+          31.82,
+          2867.889
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -12.87,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          286788.92,
+          186606.76,
+          3182.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -12.87,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1242753735",
+      "name": "盐田精品建筑 (1242753735)",
+      "nameEn": "Yantian Urban Landmark (1242753735)",
+      "file": "landmarks/yantian-lm-1242753735.glb",
+      "wgs84": {
+        "lon": 114.258099,
+        "lat": 22.592279,
+        "baseAltM": 8.97
+      },
+      "threejs": {
+        "positionM": [
+          2221.529,
+          8.97,
+          -3795.983
+        ],
+        "rotationYDeg": 44.86,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2221.529,
+          8.97,
+          -3795.983
+        ],
+        "worldEnuPositionM": [
+          2221.529,
+          8.97,
+          3795.983
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -44.86,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          379598.33,
+          222152.87,
+          897.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -44.86,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-17218324",
+      "name": "盐田精品建筑 (17218324)",
+      "nameEn": "Yantian Urban Landmark (17218324)",
+      "file": "landmarks/yantian-lm-17218324.glb",
+      "wgs84": {
+        "lon": 114.235987,
+        "lat": 22.596066,
+        "baseAltM": 43.32
+      },
+      "threejs": {
+        "positionM": [
+          -52.764,
+          43.32,
+          -4215.348
+        ],
+        "rotationYDeg": -127.17,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          52.764,
+          43.32,
+          -4215.348
+        ],
+        "worldEnuPositionM": [
+          -52.764,
+          43.32,
+          4215.348
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          127.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          421534.76,
+          -5276.37,
+          4332.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          127.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250211572",
+      "name": "盐田精品建筑 (1250211572)",
+      "nameEn": "Yantian Urban Landmark (1250211572)",
+      "file": "landmarks/yantian-lm-1250211572.glb",
+      "wgs84": {
+        "lon": 114.238237,
+        "lat": 22.607134,
+        "baseAltM": 48.72
+      },
+      "threejs": {
+        "positionM": [
+          178.656,
+          48.72,
+          -5440.994
+        ],
+        "rotationYDeg": -42.09,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -178.656,
+          48.72,
+          -5440.994
+        ],
+        "worldEnuPositionM": [
+          178.656,
+          48.72,
+          5440.994
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          42.09,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          544099.43,
+          17865.62,
+          4872.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          42.09,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250211574",
+      "name": "盐田精品建筑 (1250211574)",
+      "nameEn": "Yantian Urban Landmark (1250211574)",
+      "file": "landmarks/yantian-lm-1250211574.glb",
+      "wgs84": {
+        "lon": 114.240403,
+        "lat": 22.604261,
+        "baseAltM": 33.8
+      },
+      "threejs": {
+        "positionM": [
+          401.436,
+          33.8,
+          -5122.844
+        ],
+        "rotationYDeg": 219.36,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -401.436,
+          33.8,
+          -5122.844
+        ],
+        "worldEnuPositionM": [
+          401.436,
+          33.8,
+          5122.844
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -219.36,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          512284.44,
+          40143.65,
+          3380.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -219.36,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-977341835",
+      "name": "盐田精品建筑 (977341835)",
+      "nameEn": "Yantian Urban Landmark (977341835)",
+      "file": "landmarks/yantian-lm-977341835.glb",
+      "wgs84": {
+        "lon": 114.238534,
+        "lat": 22.602878,
+        "baseAltM": 32.11
+      },
+      "threejs": {
+        "positionM": [
+          209.204,
+          32.11,
+          -4969.694
+        ],
+        "rotationYDeg": -47.72,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -209.204,
+          32.11,
+          -4969.694
+        ],
+        "worldEnuPositionM": [
+          209.204,
+          32.11,
+          4969.694
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          47.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          496969.39,
+          20920.36,
+          3211.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          47.72,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250211575",
+      "name": "盐田精品建筑 (1250211575)",
+      "nameEn": "Yantian Urban Landmark (1250211575)",
+      "file": "landmarks/yantian-lm-1250211575.glb",
+      "wgs84": {
+        "lon": 114.237709,
+        "lat": 22.604026,
+        "baseAltM": 38.41
+      },
+      "threejs": {
+        "positionM": [
+          124.35,
+          38.41,
+          -5096.821
+        ],
+        "rotationYDeg": 135.14,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -124.35,
+          38.41,
+          -5096.821
+        ],
+        "worldEnuPositionM": [
+          124.35,
+          38.41,
+          5096.821
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -135.14,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          509682.1,
+          12434.97,
+          3841.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -135.14,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1277825849",
+      "name": "盐田精品建筑 (1277825849)",
+      "nameEn": "Yantian Urban Landmark (1277825849)",
+      "file": "landmarks/yantian-lm-1277825849.glb",
+      "wgs84": {
+        "lon": 114.326612,
+        "lat": 22.606172,
+        "baseAltM": 11.51
+      },
+      "threejs": {
+        "positionM": [
+          9268.318,
+          11.51,
+          -5334.464
+        ],
+        "rotationYDeg": -81.26,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -9268.318,
+          11.51,
+          -5334.464
+        ],
+        "worldEnuPositionM": [
+          9268.318,
+          11.51,
+          5334.464
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          81.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          533446.44,
+          926831.76,
+          1151.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          81.26,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250211573",
+      "name": "盐田精品建筑 (1250211573)",
+      "nameEn": "Yantian Urban Landmark (1250211573)",
+      "file": "landmarks/yantian-lm-1250211573.glb",
+      "wgs84": {
+        "lon": 114.239498,
+        "lat": 22.605787,
+        "baseAltM": 40.09
+      },
+      "threejs": {
+        "positionM": [
+          308.354,
+          40.09,
+          -5291.83
+        ],
+        "rotationYDeg": -43.78,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -308.354,
+          40.09,
+          -5291.83
+        ],
+        "worldEnuPositionM": [
+          308.354,
+          40.09,
+          5291.83
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          43.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          529183.04,
+          30835.42,
+          4009.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          43.78,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250211577",
+      "name": "盐田精品建筑 (1250211577)",
+      "nameEn": "Yantian Urban Landmark (1250211577)",
+      "file": "landmarks/yantian-lm-1250211577.glb",
+      "wgs84": {
+        "lon": 114.241264,
+        "lat": 22.600249,
+        "baseAltM": 23.06
+      },
+      "threejs": {
+        "positionM": [
+          489.993,
+          23.06,
+          -4678.564
+        ],
+        "rotationYDeg": 217.17,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -489.993,
+          23.06,
+          -4678.564
+        ],
+        "worldEnuPositionM": [
+          489.993,
+          23.06,
+          4678.564
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -217.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          467856.41,
+          48999.32,
+          2306.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -217.17,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-17218325",
+      "name": "盐田精品建筑 (17218325)",
+      "nameEn": "Yantian Urban Landmark (17218325)",
+      "file": "landmarks/yantian-lm-17218325.glb",
+      "wgs84": {
+        "lon": 114.252267,
+        "lat": 22.581283,
+        "baseAltM": 56.56
+      },
+      "threejs": {
+        "positionM": [
+          1621.688,
+          56.56,
+          -2578.31
+        ],
+        "rotationYDeg": 143.42,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1621.688,
+          56.56,
+          -2578.31
+        ],
+        "worldEnuPositionM": [
+          1621.688,
+          56.56,
+          2578.31
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -143.42,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          257830.97,
+          162168.82,
+          5656.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -143.42,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1247542946",
+      "name": "盐田精品建筑 (1247542946)",
+      "nameEn": "Yantian Urban Landmark (1247542946)",
+      "file": "landmarks/yantian-lm-1247542946.glb",
+      "wgs84": {
+        "lon": 114.263396,
+        "lat": 22.58896,
+        "baseAltM": 6.55
+      },
+      "threejs": {
+        "positionM": [
+          2766.343,
+          6.55,
+          -3428.444
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2766.343,
+          6.55,
+          -3428.444
+        ],
+        "worldEnuPositionM": [
+          2766.343,
+          6.55,
+          3428.444
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          342844.43,
+          276634.27,
+          655.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1247976560",
+      "name": "盐田精品建筑 (1247976560)",
+      "nameEn": "Yantian Urban Landmark (1247976560)",
+      "file": "landmarks/yantian-lm-1247976560.glb",
+      "wgs84": {
+        "lon": 114.245185,
+        "lat": 22.576253,
+        "baseAltM": 165.41
+      },
+      "threejs": {
+        "positionM": [
+          893.281,
+          165.41,
+          -2021.298
+        ],
+        "rotationYDeg": 89.59,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -893.281,
+          165.41,
+          -2021.298
+        ],
+        "worldEnuPositionM": [
+          893.281,
+          165.41,
+          2021.298
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -89.59,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          202129.82,
+          89328.1,
+          16541.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -89.59,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250631477",
+      "name": "盐田精品建筑 (1250631477)",
+      "nameEn": "Yantian Urban Landmark (1250631477)",
+      "file": "landmarks/yantian-lm-1250631477.glb",
+      "wgs84": {
+        "lon": 114.243841,
+        "lat": 22.599962,
+        "baseAltM": 22.0
+      },
+      "threejs": {
+        "positionM": [
+          755.046,
+          22.0,
+          -4646.782
+        ],
+        "rotationYDeg": -49.05,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -755.046,
+          22.0,
+          -4646.782
+        ],
+        "worldEnuPositionM": [
+          755.046,
+          22.0,
+          4646.782
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          49.05,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          464678.23,
+          75504.62,
+          2200.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          49.05,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1184240039",
+      "name": "盐田精品建筑 (1184240039)",
+      "nameEn": "Yantian Urban Landmark (1184240039)",
+      "file": "landmarks/yantian-lm-1184240039.glb",
+      "wgs84": {
+        "lon": 114.235378,
+        "lat": 22.598506,
+        "baseAltM": 43.29
+      },
+      "threejs": {
+        "positionM": [
+          -115.401,
+          43.29,
+          -4485.548
+        ],
+        "rotationYDeg": 90.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          115.401,
+          43.29,
+          -4485.548
+        ],
+        "worldEnuPositionM": [
+          -115.401,
+          43.29,
+          4485.548
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          448554.8,
+          -11540.14,
+          4329.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -90.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250828508",
+      "name": "盐田精品建筑 (1250828508)",
+      "nameEn": "Yantian Urban Landmark (1250828508)",
+      "file": "landmarks/yantian-lm-1250828508.glb",
+      "wgs84": {
+        "lon": 114.253847,
+        "lat": 22.581319,
+        "baseAltM": 26.57
+      },
+      "threejs": {
+        "positionM": [
+          1784.196,
+          26.57,
+          -2582.296
+        ],
+        "rotationYDeg": 136.89,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -1784.196,
+          26.57,
+          -2582.296
+        ],
+        "worldEnuPositionM": [
+          1784.196,
+          26.57,
+          2582.296
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -136.89,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          258229.63,
+          178419.64,
+          2657.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -136.89,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250211576",
+      "name": "盐田精品建筑 (1250211576)",
+      "nameEn": "Yantian Urban Landmark (1250211576)",
+      "file": "landmarks/yantian-lm-1250211576.glb",
+      "wgs84": {
+        "lon": 114.240172,
+        "lat": 22.601701,
+        "baseAltM": 26.3
+      },
+      "threejs": {
+        "positionM": [
+          377.677,
+          26.3,
+          -4839.355
+        ],
+        "rotationYDeg": 127.16,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -377.677,
+          26.3,
+          -4839.355
+        ],
+        "worldEnuPositionM": [
+          377.677,
+          26.3,
+          4839.355
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -127.16,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          483935.54,
+          37767.74,
+          2630.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -127.16,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-977341838",
+      "name": "盐田精品建筑 (977341838)",
+      "nameEn": "Yantian Urban Landmark (977341838)",
+      "file": "landmarks/yantian-lm-977341838.glb",
+      "wgs84": {
+        "lon": 114.237512,
+        "lat": 22.598345,
+        "baseAltM": 32.34
+      },
+      "threejs": {
+        "positionM": [
+          104.088,
+          32.34,
+          -4467.719
+        ],
+        "rotationYDeg": -50.75,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -104.088,
+          32.34,
+          -4467.719
+        ],
+        "worldEnuPositionM": [
+          104.088,
+          32.34,
+          4467.719
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          50.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          446771.92,
+          10408.76,
+          3234.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          50.75,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1428934886",
+      "name": "盐田精品建筑 (1428934886)",
+      "nameEn": "Yantian Urban Landmark (1428934886)",
+      "file": "landmarks/yantian-lm-1428934886.glb",
+      "wgs84": {
+        "lon": 114.260588,
+        "lat": 22.588228,
+        "baseAltM": 7.44
+      },
+      "threejs": {
+        "positionM": [
+          2477.531,
+          7.44,
+          -3347.384
+        ],
+        "rotationYDeg": 79.52,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2477.531,
+          7.44,
+          -3347.384
+        ],
+        "worldEnuPositionM": [
+          2477.531,
+          7.44,
+          3347.384
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -79.52,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          334738.42,
+          247753.06,
+          744.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -79.52,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1247542949",
+      "name": "盐田精品建筑 (1247542949)",
+      "nameEn": "Yantian Urban Landmark (1247542949)",
+      "file": "landmarks/yantian-lm-1247542949.glb",
+      "wgs84": {
+        "lon": 114.261729,
+        "lat": 22.58927,
+        "baseAltM": 6.53
+      },
+      "threejs": {
+        "positionM": [
+          2594.886,
+          6.53,
+          -3462.773
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -2594.886,
+          6.53,
+          -3462.773
+        ],
+        "worldEnuPositionM": [
+          2594.886,
+          6.53,
+          3462.773
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          346277.3,
+          259488.62,
+          653.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-330766452",
+      "name": "盐田精品建筑 (330766452)",
+      "nameEn": "Yantian Urban Landmark (330766452)",
+      "file": "landmarks/yantian-lm-330766452.glb",
+      "wgs84": {
+        "lon": 114.230454,
+        "lat": 22.646429,
+        "baseAltM": 62.97
+      },
+      "threejs": {
+        "positionM": [
+          -621.851,
+          62.97,
+          -9792.439
+        ],
+        "rotationYDeg": -134.66,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          621.851,
+          62.97,
+          -9792.439
+        ],
+        "worldEnuPositionM": [
+          -621.851,
+          62.97,
+          9792.439
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          134.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          979243.87,
+          -62185.11,
+          6297.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          134.66,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-247777666",
+      "name": "水平摩天楼",
+      "nameEn": "Horizontal Skyscraper",
+      "file": "landmarks/yantian-lm-247777666.glb",
+      "wgs84": {
+        "lon": 114.299684,
+        "lat": 22.600759,
+        "baseAltM": 5.54
+      },
+      "threejs": {
+        "positionM": [
+          6498.684,
+          5.54,
+          -4735.04
+        ],
+        "rotationYDeg": 136.56,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -6498.684,
+          5.54,
+          -4735.04
+        ],
+        "worldEnuPositionM": [
+          6498.684,
+          5.54,
+          4735.04
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -136.56,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          473504.04,
+          649868.36,
+          554.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -136.56,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1250828492",
+      "name": "盐田精品建筑 (1250828492)",
+      "nameEn": "Yantian Urban Landmark (1250828492)",
+      "file": "landmarks/yantian-lm-1250828492.glb",
+      "wgs84": {
+        "lon": 114.266482,
+        "lat": 22.584983,
+        "baseAltM": 7.32
+      },
+      "threejs": {
+        "positionM": [
+          3083.748,
+          7.32,
+          -2988.04
+        ],
+        "rotationYDeg": -70.56,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -3083.748,
+          7.32,
+          -2988.04
+        ],
+        "worldEnuPositionM": [
+          3083.748,
+          7.32,
+          2988.04
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          70.56,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          298803.98,
+          308374.8,
+          732.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          70.56,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-1077381811",
+      "name": "停车列检库",
+      "nameEn": "Yantian Urban Landmark (1077381811)",
+      "file": "landmarks/yantian-lm-1077381811.glb",
+      "wgs84": {
+        "lon": 114.240541,
+        "lat": 22.581841,
+        "baseAltM": 58.74
+      },
+      "threejs": {
+        "positionM": [
+          415.63,
+          58.74,
+          -2640.101
+        ],
+        "rotationYDeg": 0.0,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          -415.63,
+          58.74,
+          -2640.101
+        ],
+        "worldEnuPositionM": [
+          415.63,
+          58.74,
+          2640.101
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          264010.14,
+          41563.02,
+          5874.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "id": "yantian-lm-564219273",
+      "name": "壹海街",
+      "nameEn": "One City Avenue",
+      "file": "landmarks/yantian-lm-564219273.glb",
+      "wgs84": {
+        "lon": 114.232989,
+        "lat": 22.556951,
+        "baseAltM": 8.16
+      },
+      "threejs": {
+        "positionM": [
+          -361.118,
+          8.16,
+          116.164
+        ],
+        "rotationYDeg": 69.92,
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unity": {
+        "comment": "glTFast positionM in Unity meters (-X East, +Y Up, -Z North). worldEnuPositionM uses +X East, +Y Up, +Z North.",
+        "positionM": [
+          361.118,
+          8.16,
+          116.164
+        ],
+        "worldEnuPositionM": [
+          -361.118,
+          8.16,
+          -116.164
+        ],
+        "rotationEulerDeg": [
+          0.0,
+          -69.92,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "unreal": {
+        "comment": "UE5 Left-Handed Z-Up Centimeters (+X North, +Y East, +Z Up) matching UE5 GeoReferencing ENU tangent plane",
+        "locationCm": [
+          -11616.4,
+          -36111.8,
+          816.0
+        ],
+        "rotationPYRDeg": [
+          0.0,
+          -69.92,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

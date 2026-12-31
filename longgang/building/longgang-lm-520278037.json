@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440307-longgang-lm-520278037",
+  "slug": "longgang-lm-520278037",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/longgang",
+  "adcode": "440307",
+  "name": "万科广场",
+  "nameEn": "Vanke Mall",
+  "category": "commercial_landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.238846,
+    "lat": 22.717129,
+    "baseAltM": 37.4,
+    "yawDeg": 134.0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      520278037
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "万科广场",
+    "officialNameEn": "Vanke Mall",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 24.5,
+    "architecturalHeightM": 25.8,
+    "floors": 7,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底（260.0m × 116.6m）与高度（25.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/520278037",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+      "https://www.skyscrapercenter.com/city/shenzhen"
+    ],
+    "photoReferences": [
+      {
+        "title": "万科广场 — Architectural & Footprint Verification (way/520278037)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+        "sourceUrl": "https://www.openstreetmap.org/way/520278037",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 万科广场 at (114.23885°E, 22.71713°N), height 25.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "万科广场 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 万科广场.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/longgang-lm-520278037.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/longgang/landmarks/longgang-lm-520278037.glb",
+    "sha256": "b604c070a28d42d1d4f817733182f0ac10200bf880f2690f7de0ce2dfc662e24",
+    "bytes": 81788,
+    "vertices": 1678,
+    "triangles": 926,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

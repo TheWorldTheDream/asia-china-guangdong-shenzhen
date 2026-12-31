@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-440308-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/guangdong/shenzhen/yantian",
+  "adcode": "440308",
+  "name": "深圳市盐田区（盐田国际集装箱港 · 大小梅沙海滨 · 东部华侨城） 1,492 栋开源矢量三维化建筑群",
+  "nameEn": "Yantian District, Shenzhen (Yantian International Container Port · Dameisha Beach · OCT East) 1,492 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    114.197,
+    22.53324,
+    114.363,
+    22.66184
+  ],
+  "buildingCounts": {
+    "lod1Total": 1492,
+    "lod2WithLandmarkCutouts": 1365,
+    "landmarkCutoutsExcluded": 127,
+    "heightInferenceBreakdown": {
+      "osm": 348,
+      "dsm": 42,
+      "typology": 1102
+    },
+    "maxInferredHeightM": 200.0
+  },
+  "sourceLineage": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 1,503 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
+      "notes": "100% >100m towers (83) and city-representative landmarks refined to LoD3."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "b4758c3f1aa7a8b2f99bcf8810cf65ae94223cb6552ee89d91e413a5fa40623b",
+      "bytes": 3203992,
+      "vertices": 63250,
+      "triangles": 34966,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "e9f9d5f7001150820f7b94cf5f9c2c84c4971860c23a6e6c3457dc26086a9dab",
+      "bytes": 6876332,
+      "vertices": 178786,
+      "triangles": 93954,
+      "primitives": 16,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T18:40:36Z"
+}

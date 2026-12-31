@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-e0c8333c0752",
+  "id": "asia/china/guangdong/shenzhen/futian",
+  "adcode": "440304",
+  "name": "深圳市福田区（平安金融中心CBD · 市民中心 · 香蜜湖 · 河套）",
+  "nameEn": "Futian District, Shenzhen (Ping An Finance Centre CBD · Civic Center · Xiangmihu · Hetao)",
+  "description": "深圳市福田区（平安金融中心CBD · 市民中心 · 香蜜湖 · 河套）开源三维数字孪生区块：真实海岸线/水动力地形、PBR 路网、6,000 栋全区建筑及 100% 百米以上超高层与代表性地标 LoD3 精模。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 114.0558,
+    "lat": 22.5342,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.98057,
+    22.494,
+    114.118,
+    22.59
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "福田CBD平安金融中心与市民中心中轴总览",
+      "lon": 114.0558,
+      "lat": 22.5265,
+      "altM": 540.0,
+      "headingDeg": 0,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "市民中心大鹏展翅礼仪广场漫步",
+      "lon": 114.0556,
+      "lat": 22.5415,
+      "altM": 8.0,
+      "headingDeg": 0,
+      "pitchDeg": 6
+    },
+    "drone": {
+      "name": "平安金融中心599米云端FPV穿越",
+      "lon": 114.0535,
+      "lat": 22.5315,
+      "altM": 260.0,
+      "headingDeg": 35,
+      "pitchDeg": -12
+    },
+    "drive": {
+      "name": "深南大道福田CBD巡航",
+      "lon": 114.048,
+      "lat": 22.5385,
+      "altM": 7.5,
+      "headingDeg": 90,
+      "pitchDeg": -3
+    },
+    "cruise": {
+      "name": "深圳湾红树林与深圳河口观景",
+      "lon": 114.025,
+      "lat": 22.519,
+      "altM": 15.0,
+      "headingDeg": 45,
+      "pitchDeg": 3
+    }
+  },
+  "stats": {
+    "buildingsCount": 3097,
+    "buildingsMidCount": 2460,
+    "landmarkCutouts": 637,
+    "landmarksCount": 636,
+    "landmarkBuildingsCount": 636,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 2330,
+      "dsm": 48,
+      "typology": 719
+    },
+    "buildingArchetypes": {
+      "residential_balcony_tower": 1108,
+      "tech_headquarters": 128,
+      "industrial_depot": 43,
+      "modern_curtain_tower": 862,
+      "jiangnan_heritage": 3,
+      "financial_gold_tower": 144,
+      "academic_campus": 172
+    },
+    "maxBuildingHeightM": 599.1,
+    "elevationRangeM": [
+      -0.55,
+      376.75
+    ],
+    "bytes": {
+      "terrainLow": 535148,
+      "terrainMid": 3645956,
+      "water": 998784,
+      "roads": 6279264,
+      "buildingsLow": 9529384,
+      "buildingsMid": 19706944
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 27139,
+      "roads": 104636,
+      "buildingsLow": 106333,
+      "buildingsMid": 275518
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,100 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
+      "notes": "100% >100m towers (595) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

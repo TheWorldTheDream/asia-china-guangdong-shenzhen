@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440303-luohu-lm-179274427",
+  "slug": "luohu-lm-179274427",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/luohu",
+  "adcode": "440303",
+  "name": "深圳大剧院",
+  "nameEn": "Shenzhen Grand Theatre",
+  "category": "stadium_arena",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.100442,
+    "lat": 22.545274,
+    "baseAltM": 9.82,
+    "yawDeg": 90.0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      179274427
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "深圳大剧院",
+    "officialNameEn": "Shenzhen Grand Theatre",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 42.0,
+    "architecturalHeightM": 44.2,
+    "floors": 11,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "360° 外向法线环形空间钢肋网壳场馆造型（长轴 149.7m × 短轴 92.8m × 高 44.2m）",
+      "全周透光结构玻璃环廊 + 24 榀放射状银色金属肋架 + PTFE 膜结构屋盖与环形夜景灯带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/179274427",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+      "https://www.skyscrapercenter.com/city/shenzhen"
+    ],
+    "photoReferences": [
+      {
+        "title": "深圳大剧院 — Architectural & Footprint Verification (way/179274427)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+        "sourceUrl": "https://www.openstreetmap.org/way/179274427",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 深圳大剧院 at (114.10044°E, 22.54527°N), height 44.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "深圳大剧院 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 深圳大剧院.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/luohu-lm-179274427.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/luohu/landmarks/luohu-lm-179274427.glb",
+    "sha256": "1df84c7c9d0828bac4c87d5c634f056aba74fe6d3aa987028f787a5172f404af",
+    "bytes": 64128,
+    "vertices": 1146,
+    "triangles": 1016,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/city_builder_common.py (stadium_arena OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

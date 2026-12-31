@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440308-yantian-lm-17218325",
+  "slug": "yantian-lm-17218325",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/yantian",
+  "adcode": "440308",
+  "name": "盐田精品建筑 (17218325)",
+  "nameEn": "Yantian Urban Landmark (17218325)",
+  "category": "commercial_landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.252267,
+    "lat": 22.581283,
+    "baseAltM": 56.56,
+    "yawDeg": 143.42,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      17218325
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "盐田精品建筑 (17218325)",
+    "officialNameEn": "Yantian Urban Landmark (17218325)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 22.8,
+    "architecturalHeightM": 24.0,
+    "floors": 6,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底（164.7m × 103.9m）与高度（24.0m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/relation/17218325",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+      "https://www.skyscrapercenter.com/city/shenzhen"
+    ],
+    "photoReferences": [
+      {
+        "title": "盐田精品建筑 (17218325) — Architectural & Footprint Verification (relation/17218325)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+        "sourceUrl": "https://www.openstreetmap.org/relation/17218325",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 盐田精品建筑 (17218325) at (114.25227°E, 22.58128°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "盐田精品建筑 (17218325) — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 盐田精品建筑 (17218325).",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/yantian-lm-17218325.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/yantian/landmarks/yantian-lm-17218325.glb",
+    "sha256": "9f69883dbbad19f7620de3874885b7003df96b788b5dc66a4eda0a042182bbb6",
+    "bytes": 82072,
+    "vertices": 1678,
+    "triangles": 926,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

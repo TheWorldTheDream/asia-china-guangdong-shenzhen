@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440311-guangming-lm-1422986967",
+  "slug": "guangming-lm-1422986967",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/guangming",
+  "adcode": "440311",
+  "name": "光明195米超高层地标 (1422986967)",
+  "nameEn": "Guangming 195m High-Rise (1422986967)",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.930216,
+    "lat": 22.745105,
+    "baseAltM": 24.05,
+    "yawDeg": 135.83,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      1422986967
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "光明195米超高层地标 (1422986967)",
+    "officialNameEn": "Guangming 195m High-Rise (1422986967)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 185.5,
+    "architecturalHeightM": 195.3,
+    "floors": 50,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 41.5m × 高 195.3m，绝无单侧背向剔除空洞）",
+      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1422986967",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+      "https://www.skyscrapercenter.com/city/shenzhen"
+    ],
+    "photoReferences": [
+      {
+        "title": "光明195米超高层地标 (1422986967) — Architectural & Footprint Verification (way/1422986967)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+        "sourceUrl": "https://www.openstreetmap.org/way/1422986967",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 光明195米超高层地标 (1422986967) at (113.93022°E, 22.74510°N), height 195.3m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "光明195米超高层地标 (1422986967) — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 光明195米超高层地标 (1422986967).",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/guangming-lm-1422986967.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/guangming/landmarks/guangming-lm-1422986967.glb",
+    "sha256": "3c8aed927aee7f3f6faa1bb8e6ded41088cf94b2f9317b65f648790265ad1eb8",
+    "bytes": 107968,
+    "vertices": 1886,
+    "triangles": 2726,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

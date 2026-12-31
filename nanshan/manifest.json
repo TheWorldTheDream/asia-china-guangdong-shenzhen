@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-4938db867db6",
+  "id": "asia/china/guangdong/shenzhen/nanshan",
+  "adcode": "440305",
+  "name": "深圳市南山区（深圳湾超级总部 · 后海春笋 · 前海 · 科技园）",
+  "nameEn": "Nanshan District, Shenzhen (Shenzhen Bay Super HQ · Houhai Spring Bamboo · Qianhai · Hi-Tech Park)",
+  "description": "深圳市南山区（深圳湾超级总部 · 后海春笋 · 前海 · 科技园）开源三维数字孪生区块：真实海岸线/水动力地形、PBR 路网、6,376 栋全区建筑及 100% 百米以上超高层与代表性地标 LoD3 精模。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 113.9435,
+    "lat": 22.518,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.86,
+    22.46365,
+    114.02318,
+    22.64892
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "深圳湾后海春笋与春茧海湾天际线总览",
+      "lon": 113.9545,
+      "lat": 22.514,
+      "altM": 460.0,
+      "headingDeg": 295,
+      "pitchDeg": -20
+    },
+    "walk": {
+      "name": "深圳湾人才公园观春笋春茧漫步",
+      "lon": 113.9478,
+      "lat": 22.5172,
+      "altM": 6.5,
+      "headingDeg": 285,
+      "pitchDeg": 8
+    },
+    "drone": {
+      "name": "腾讯滨海大厦三连桥科技园FPV穿越",
+      "lon": 113.9328,
+      "lat": 22.521,
+      "altM": 155.0,
+      "headingDeg": 315,
+      "pitchDeg": -8
+    },
+    "drive": {
+      "name": "滨海大道深圳湾走廊巡航",
+      "lon": 113.945,
+      "lat": 22.5235,
+      "altM": 7.5,
+      "headingDeg": 270,
+      "pitchDeg": -3
+    },
+    "cruise": {
+      "name": "深圳湾海滨观景航线",
+      "lon": 113.9535,
+      "lat": 22.5125,
+      "altM": 12.0,
+      "headingDeg": 300,
+      "pitchDeg": 4
+    }
+  },
+  "stats": {
+    "buildingsCount": 3100,
+    "buildingsMidCount": 2176,
+    "landmarkCutouts": 924,
+    "landmarksCount": 920,
+    "landmarkBuildingsCount": 920,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 2583,
+      "dsm": 26,
+      "typology": 491
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 877,
+      "tech_headquarters": 230,
+      "residential_balcony_tower": 769,
+      "industrial_depot": 36,
+      "financial_gold_tower": 194,
+      "academic_campus": 66,
+      "jiangnan_heritage": 4
+    },
+    "maxBuildingHeightM": 392.5,
+    "elevationRangeM": [
+      -0.55,
+      381.91
+    ],
+    "bytes": {
+      "terrainLow": 535140,
+      "terrainMid": 3645952,
+      "water": 1367040,
+      "roads": 6547936,
+      "buildingsLow": 8942816,
+      "buildingsMid": 19271584
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 37782,
+      "roads": 109712,
+      "buildingsLow": 99454,
+      "buildingsMid": 268957
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,109 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
+      "notes": "100% >100m towers (886) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

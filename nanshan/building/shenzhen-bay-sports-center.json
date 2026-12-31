@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440305-shenzhen-bay-sports-center",
+  "slug": "shenzhen-bay-sports-center",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/nanshan",
+  "adcode": "440305",
+  "name": "深圳湾体育中心（春茧）",
+  "nameEn": "Shenzhen Bay Sports Center (Spring Cocoon)",
+  "category": "stadium",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.943681,
+    "lat": 22.520974,
+    "baseAltM": 2.46,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 155.0,
+    "replacesOsmIds": [
+      665408865,
+      665408866
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "深圳湾体育中心（春茧）",
+    "officialNameEn": "Shenzhen Bay Sports Center (Spring Cocoon)",
+    "architect": "AXS Satow + 北京市建筑设计研究院 (BIAD)",
+    "structuralHeightM": 48.9,
+    "architecturalHeightM": 52.0,
+    "floors": 6,
+    "structuralSystem": "320米一体式银白穿孔单层斜交钢网壳“春茧”包裹体育场与体育馆 + 面向深圳湾敞开式海景拱门切口",
+    "keyFeaturesVerified": [
+      "一体式花生双瓣曲面银白斜交菱形钢肋“春茧”外衣同时包裹西侧标准绿茵足球看台碗与东侧室内体育馆",
+      "东南侧精确留出面向深圳湾与人才公园的标志性“树根海景视窗”拱形大开口，内外双面法线完整封闭"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/665408865",
+      "https://commons.wikimedia.org/wiki/Category:Shenzhen_Bay_Sports_Center"
+    ],
+    "photoReferences": [
+      {
+        "title": "深圳湾体育中心（春茧） — Architectural & Footprint Verification (way/665408865)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_Bay_Sports_Center",
+        "sourceUrl": "https://www.openstreetmap.org/way/665408865",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 深圳湾体育中心（春茧） at (113.94368°E, 22.52097°N), height 52.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/shenzhen-bay-sports-center.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/nanshan/landmarks/shenzhen-bay-sports-center.glb",
+    "sha256": "804ac2054ce3426bcae90bf70d6fdf3138c47c9586d73c5c0205143e767f5cd6",
+    "bytes": 973908,
+    "vertices": 24191,
+    "triangles": 15424,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_sky",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/build_shenzhen_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

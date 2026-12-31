@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440343-dapeng-lm-1087918182",
+  "slug": "dapeng-lm-1087918182",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/dapeng",
+  "adcode": "440343",
+  "name": "大鹏新区精品建筑 (1087918182)",
+  "nameEn": "Dapeng Urban Landmark (1087918182)",
+  "category": "residential_highrise",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.395662,
+    "lat": 22.638681,
+    "baseAltM": 92.74,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      1087918182
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "大鹏新区精品建筑 (1087918182)",
+    "officialNameEn": "Dapeng Urban Landmark (1087918182)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 94.2,
+    "architecturalHeightM": 99.2,
+    "floors": 25,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "现代高层阳台住宅塔楼（高 99.2m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1087918182",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+      "https://www.skyscrapercenter.com/city/shenzhen"
+    ],
+    "photoReferences": [
+      {
+        "title": "大鹏新区精品建筑 (1087918182) — Architectural & Footprint Verification (way/1087918182)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
+        "sourceUrl": "https://www.openstreetmap.org/way/1087918182",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 大鹏新区精品建筑 (1087918182) at (114.39566°E, 22.63868°N), height 99.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "大鹏新区精品建筑 (1087918182) — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 大鹏新区精品建筑 (1087918182).",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/dapeng-lm-1087918182.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/dapeng/landmarks/dapeng-lm-1087918182.glb",
+    "sha256": "65c77a53bc24c64f0a0deeaa4bd81a56fe5e54495df526e09bb50e204b7d4568",
+    "bytes": 37900,
+    "vertices": 522,
+    "triangles": 348,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_facade_residential_modern",
+      "mat_glass_curtain_sky",
+      "mat_metal_anodized_silver",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

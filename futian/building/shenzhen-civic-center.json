@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440304-shenzhen-civic-center",
+  "slug": "shenzhen-civic-center",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/futian",
+  "adcode": "440304",
+  "name": "深圳市民中心（大鹏展翅）",
+  "nameEn": "Shenzhen Civic Center",
+  "category": "civic_landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.054522,
+    "lat": 22.546317,
+    "baseAltM": 6.12,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 195.0,
+    "replacesOsmIds": [
+      10837975
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "深圳市民中心（大鹏展翅）",
+    "officialNameEn": "Shenzhen Civic Center",
+    "architect": "Lee/Timchula Architects (John M.Y. Lee & Michael Timchula)",
+    "structuralHeightM": 79.6,
+    "architecturalHeightM": 84.7,
+    "floors": 15,
+    "structuralSystem": "486米超大跨度银顶金腹双曲展翅钢网架屋盖 + 红圆柱议事厅 + 84.7米黄方塔博物馆中轴",
+    "keyFeaturesVerified": [
+      "486米宽双曲飞扬银色上翼面与香槟金下腹面大鹏展翅巨型悬挑屋盖（上下双面真实法线建构）",
+      "屋盖下精确还原红色圆柱人大议事厅、穿出屋脊至84.7米的黄色方塔及斜向V形树状支撑钢柱群"
+    ],
+    "nightLighting": {
+      "signature": "福田中轴线大鹏展翅金色腹面泛光与翼尖流光溢彩灯光秀",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/10837975",
+      "https://commons.wikimedia.org/wiki/Category:Shenzhen_Civic_Center"
+    ],
+    "photoReferences": [
+      {
+        "title": "深圳市民中心（大鹏展翅） — Architectural & Footprint Verification (way/10837975)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_Civic_Center",
+        "sourceUrl": "https://www.openstreetmap.org/way/10837975",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 深圳市民中心（大鹏展翅） at (114.05452°E, 22.54632°N), height 84.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/shenzhen-civic-center.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/futian/landmarks/shenzhen-civic-center.glb",
+    "sha256": "bf696b6d0c687dd42defcdc78c9010aefd089b8d379658bba66d042af92bdb2b",
+    "bytes": 434896,
+    "vertices": 10267,
+    "triangles": 7312,
+    "primitives": 13,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary",
+      "mat_civic_red_council"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/build_shenzhen_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

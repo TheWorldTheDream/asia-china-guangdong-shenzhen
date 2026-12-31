@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440309-shenzhen-north-station",
+  "slug": "shenzhen-north-station",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/longhua",
+  "adcode": "440309",
+  "name": "深圳北站高铁综合交通枢纽",
+  "nameEn": "Shenzhen North Railway Station",
+  "category": "transport_hub",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.024108,
+    "lat": 22.612204,
+    "baseAltM": 80.59,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 185.0,
+    "replacesOsmIds": [
+      1212433645,
+      370233869
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "深圳北站高铁综合交通枢纽",
+    "officialNameEn": "Shenzhen North Railway Station",
+    "architect": "中南建筑设计院 (CSADI)",
+    "structuralHeightM": 40.4,
+    "architecturalHeightM": 43.0,
+    "floors": 5,
+    "structuralSystem": "43米波浪拱形大跨度空间钢网架主站房屋盖 + 5道横向采光天窗带 + 南北双侧高铁无柱站台雨棚群",
+    "keyFeaturesVerified": [
+      "268米×148米双曲波浪拱形银色金属大屋盖（上下双面法线）与5条横向高侧采光天窗",
+      "四周三维内凹玻璃幕墙候车大厅及南北延伸的高铁站台雨棚阵列"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1212433645",
+      "https://commons.wikimedia.org/wiki/Category:Shenzhen_North_Railway_Station"
+    ],
+    "photoReferences": [
+      {
+        "title": "深圳北站高铁综合交通枢纽 — Architectural & Footprint Verification (way/1212433645)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_North_Railway_Station",
+        "sourceUrl": "https://www.openstreetmap.org/way/1212433645",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 深圳北站高铁综合交通枢纽 at (114.02411°E, 22.61220°N), height 43.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/shenzhen-north-station.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/longhua/landmarks/shenzhen-north-station.glb",
+    "sha256": "a7f6d1cd78ddcb09ef6c64b327edec18b54dd4dfdf52974067cc5a36e01aa663",
+    "bytes": 276800,
+    "vertices": 6354,
+    "triangles": 4910,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/build_shenzhen_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440303-shun-hing-diwang",
+  "slug": "shun-hing-diwang",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/luohu",
+  "adcode": "440303",
+  "name": "地王大厦（信兴广场）",
+  "nameEn": "Shun Hing Square (Diwang Building)",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.105523,
+    "lat": 22.545343,
+    "baseAltM": 11.4,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 46.0,
+    "replacesOsmIds": [
+      64601041,
+      1145586647
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "地王大厦（信兴广场）",
+    "officialNameEn": "Shun Hing Square (Diwang Building)",
+    "architect": "K.Y. Cheung Design Associates",
+    "structuralHeightM": 361.0,
+    "architecturalHeightM": 384.0,
+    "floors": 69,
+    "structuralSystem": "翡翠青绿反光玻璃主塔身 + 东西两侧半圆柱形浅色花岗石核心筒翼楼 + 顶部双子格构钢桅杆塔尖（384.0m）",
+    "keyFeaturesVerified": [
+      "深圳改革开放经典天际线标志：青绿色玻璃主楼夹于东西两座312米高的圆弧形石材端核之间",
+      "69层深港之窗观景台山花冠顶与两座直刺384.0米高空的四肢空间格构发光钢塔尖"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/64601041",
+      "https://commons.wikimedia.org/wiki/Category:Shun_Hing_Square",
+      "https://www.skyscrapercenter.com/building/shun-hing-square/238"
+    ],
+    "photoReferences": [
+      {
+        "title": "地王大厦（信兴广场） — Architectural & Footprint Verification (way/64601041)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shun_Hing_Square",
+        "sourceUrl": "https://www.openstreetmap.org/way/64601041",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 地王大厦（信兴广场） at (114.10552°E, 22.54534°N), height 384.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "地王大厦（信兴广场） — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/shun-hing-square/238",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 地王大厦（信兴广场）.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/shun-hing-diwang.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/luohu/landmarks/shun-hing-diwang.glb",
+    "sha256": "3f5a2b2950ff46d7637227811e99e0449e0f71e4615ed29070391504c329b8ba",
+    "bytes": 933352,
+    "vertices": 22162,
+    "triangles": 17262,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_curtain_teal",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/build_shenzhen_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-440306-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/guangdong/shenzhen/baoan",
+  "adcode": "440306",
+  "name": "深圳市宝安区（宝安中心湾区之光 · 深圳宝安国际机场T3） 3,095 栋开源矢量三维化建筑群",
+  "nameEn": "Bao'an District, Shenzhen (Bao'an Center Oh Bay Ferris Wheel · Shenzhen Bao'an Airport T3) 3,095 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    113.742,
+    22.527,
+    113.97569,
+    22.84842
+  ],
+  "buildingCounts": {
+    "lod1Total": 3095,
+    "lod2WithLandmarkCutouts": 2533,
+    "landmarkCutoutsExcluded": 562,
+    "heightInferenceBreakdown": {
+      "osm": 1487,
+      "dsm": 64,
+      "typology": 1544
+    },
+    "maxInferredHeightM": 240.0
+  },
+  "sourceLineage": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,102 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
+      "notes": "100% >100m towers (424) and city-representative landmarks refined to LoD3."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "ae1acec1f11c70f24ced7d469f412ffb0bf25ddf6a4359cbe4b2c83eab781e42",
+      "bytes": 8432472,
+      "vertices": 166120,
+      "triangles": 93482,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "3c0b9e438eaef87c27a3c945e8aabcd1ba93430770a03ad780a18df0d17f223f",
+      "bytes": 16560276,
+      "vertices": 430478,
+      "triangles": 229762,
+      "primitives": 16,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T18:40:36Z"
+}

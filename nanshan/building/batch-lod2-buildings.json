@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-440305-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/guangdong/shenzhen/nanshan",
+  "adcode": "440305",
+  "name": "深圳市南山区（深圳湾超级总部 · 后海春笋 · 前海 · 科技园） 3,100 栋开源矢量三维化建筑群",
+  "nameEn": "Nanshan District, Shenzhen (Shenzhen Bay Super HQ · Houhai Spring Bamboo · Qianhai · Hi-Tech Park) 3,100 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    113.86,
+    22.46365,
+    114.02318,
+    22.64892
+  ],
+  "buildingCounts": {
+    "lod1Total": 3100,
+    "lod2WithLandmarkCutouts": 2176,
+    "landmarkCutoutsExcluded": 924,
+    "heightInferenceBreakdown": {
+      "osm": 2583,
+      "dsm": 26,
+      "typology": 491
+    },
+    "maxInferredHeightM": 392.5
+  },
+  "sourceLineage": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,109 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
+      "notes": "100% >100m towers (886) and city-representative landmarks refined to LoD3."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "7c714a1a89352d87a58aace9fef5c82df192cc4a20a182df1a2581c7a270acd3",
+      "bytes": 8942816,
+      "vertices": 176090,
+      "triangles": 99454,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "17fede563c4a01b2014b02e3e850da6ff991721a4f32e7c51c42d716c4a4d655",
+      "bytes": 19271584,
+      "vertices": 500509,
+      "triangles": 268957,
+      "primitives": 16,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T18:40:36Z"
+}

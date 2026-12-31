@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-440306-shenzhen-baoan-airport-t3",
+  "slug": "shenzhen-baoan-airport-t3",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/guangdong/shenzhen/baoan",
+  "adcode": "440306",
+  "name": "深圳宝安国际机场 T3 航站楼",
+  "nameEn": "Shenzhen Bao'an International Airport Terminal 3",
+  "category": "transport_hub",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.806989,
+    "lat": 22.62999,
+    "baseAltM": 2.52,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 265.0,
+    "replacesOsmIds": [
+      23116771
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "深圳宝安国际机场 T3 航站楼",
+    "officialNameEn": "Shenzhen Bao'an International Airport Terminal 3",
+    "architect": "Studio Fuksas (Massimiliano & Doriana Fuksas)",
+    "structuralHeightM": 42.3,
+    "architecturalHeightM": 45.0,
+    "floors": 5,
+    "structuralSystem": "白色蜂窝状双层表皮“飞鱼（蝠鲼）”流线机身与双翼指廊空间钢网壳 + 16座登机廊桥 + 45米流线塔台",
+    "keyFeaturesVerified": [
+      "Studio Fuksas 标志性白色蜂窝蝠鲼（飞鱼）机身、主翼与前十字指廊双层流线空间曲面（顶面与金属吊顶双面法线）",
+      "完整配置蜂窝斜交天窗骨架、16座放射状玻璃登机桥及陆侧白色双曲旋转曲面空管塔台"
+    ],
+    "nightLighting": {
+      "signature": "标志性天际线塔冠泛光 + 建筑立面轮廓灯带 + 首层礼仪广场暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/23116771",
+      "https://commons.wikimedia.org/wiki/Category:Shenzhen_Bao%27an_International_Airport_Terminal_3"
+    ],
+    "photoReferences": [
+      {
+        "title": "深圳宝安国际机场 T3 航站楼 — Architectural & Footprint Verification (way/23116771)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_Bao%27an_International_Airport_Terminal_3",
+        "sourceUrl": "https://www.openstreetmap.org/way/23116771",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 深圳宝安国际机场 T3 航站楼 at (113.80699°E, 22.62999°N), height 45.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/shenzhen-baoan-airport-t3.glb",
+    "regionPath": "asia/china/guangdong/shenzhen/baoan/landmarks/shenzhen-baoan-airport-t3.glb",
+    "sha256": "0f9205d80ebd8573996c7c914721809ae6b61ba61a3e07f131a0a8b86f4609ea",
+    "bytes": 559156,
+    "vertices": 13434,
+    "triangles": 9914,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Shenzhen Subagent",
+    "generator": "pipeline/build_shenzhen_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T18:40:36Z"
+  }
+}

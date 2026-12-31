@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-bfb218d2f2af",
+  "id": "asia/china/guangdong/shenzhen/luohu",
+  "adcode": "440303",
+  "name": "深圳市罗湖区（蔡屋围京基100 · 地王大厦 · 国贸 · 梧桐山）",
+  "nameEn": "Luohu District, Shenzhen (Caiwuwei KK100 · Shun Hing Diwang · Guomao · Wutong Mountain)",
+  "description": "深圳市罗湖区（蔡屋围京基100 · 地王大厦 · 国贸 · 梧桐山）开源三维数字孪生区块：真实海岸线/水动力地形、PBR 路网、6,000 栋全区建筑及 100% 百米以上超高层与代表性地标 LoD3 精模。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 114.1065,
+    "lat": 22.5435,
+    "altM": 0.0
+  },
+  "bounds": [
+    114.06287,
+    22.517,
+    114.23,
+    22.626
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "罗湖蔡屋围京基100与地王双璧天际线",
+      "lon": 114.108,
+      "lat": 22.5345,
+      "altM": 480.0,
+      "headingDeg": 0,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "深南东路地王与京基100金融街漫步",
+      "lon": 114.1082,
+      "lat": 22.5405,
+      "altM": 8.0,
+      "headingDeg": 350,
+      "pitchDeg": 10
+    },
+    "drone": {
+      "name": "京基100玻璃穹顶至地王双塔尖FPV",
+      "lon": 114.105,
+      "lat": 22.54,
+      "altM": 280.0,
+      "headingDeg": 65,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "深南东路罗湖黄金走廊巡航",
+      "lon": 114.114,
+      "lat": 22.5418,
+      "altM": 8.0,
+      "headingDeg": 270,
+      "pitchDeg": -3
+    },
+    "cruise": {
+      "name": "深圳水库与深圳河界面观景",
+      "lon": 114.142,
+      "lat": 22.562,
+      "altM": 32.0,
+      "headingDeg": 240,
+      "pitchDeg": -4
+    }
+  },
+  "stats": {
+    "buildingsCount": 3088,
+    "buildingsMidCount": 2828,
+    "landmarkCutouts": 260,
+    "landmarksCount": 256,
+    "landmarkBuildingsCount": 256,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 1155,
+      "dsm": 149,
+      "typology": 1784
+    },
+    "buildingArchetypes": {
+      "residential_balcony_tower": 1415,
+      "academic_campus": 237,
+      "modern_curtain_tower": 927,
+      "financial_gold_tower": 79,
+      "tech_headquarters": 92,
+      "jiangnan_heritage": 37,
+      "industrial_depot": 41
+    },
+    "maxBuildingHeightM": 441.8,
+    "elevationRangeM": [
+      -0.55,
+      889.66
+    ],
+    "bytes": {
+      "terrainLow": 535140,
+      "terrainMid": 3645948,
+      "water": 778020,
+      "roads": 6583944,
+      "buildingsLow": 9357828,
+      "buildingsMid": 18817864
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 18196,
+      "roads": 109984,
+      "buildingsLow": 104338,
+      "buildingsMid": 261931
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,101 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
+      "notes": "100% >100m towers (229) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

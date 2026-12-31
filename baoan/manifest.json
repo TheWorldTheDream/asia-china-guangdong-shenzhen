@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-04d0e7b0432d",
+  "id": "asia/china/guangdong/shenzhen/baoan",
+  "adcode": "440306",
+  "name": "深圳市宝安区（宝安中心湾区之光 · 深圳宝安国际机场T3）",
+  "nameEn": "Bao'an District, Shenzhen (Bao'an Center Oh Bay Ferris Wheel · Shenzhen Bao'an Airport T3)",
+  "description": "深圳市宝安区（宝安中心湾区之光 · 深圳宝安国际机场T3）开源三维数字孪生区块：真实海岸线/水动力地形、PBR 路网、6,000 栋全区建筑及 100% 百米以上超高层与代表性地标 LoD3 精模。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 113.8825,
+    "lat": 22.5515,
+    "altM": 0.0
+  },
+  "bounds": [
+    113.742,
+    22.527,
+    113.97569,
+    22.84842
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "前海湾宝安中心与湾区之光摩天轮海景总览",
+      "lon": 113.878,
+      "lat": 22.5365,
+      "altM": 380.0,
+      "headingDeg": 25,
+      "pitchDeg": -20
+    },
+    "walk": {
+      "name": "欢乐港湾湾区之光摩天轮海滨漫步",
+      "lon": 113.8825,
+      "lat": 22.5408,
+      "altM": 6.5,
+      "headingDeg": 0,
+      "pitchDeg": 12
+    },
+    "drone": {
+      "name": "宝安国际机场T3飞鱼航站楼低空巡礼",
+      "lon": 113.8115,
+      "lat": 22.6215,
+      "altM": 195.0,
+      "headingDeg": 0,
+      "pitchDeg": -18
+    },
+    "drive": {
+      "name": "宝安大道与创业一路巡航",
+      "lon": 113.884,
+      "lat": 22.551,
+      "altM": 7.5,
+      "headingDeg": 180,
+      "pitchDeg": -3
+    },
+    "cruise": {
+      "name": "前海湾海上观摩天轮航线",
+      "lon": 113.881,
+      "lat": 22.5375,
+      "altM": 10.0,
+      "headingDeg": 15,
+      "pitchDeg": 6
+    }
+  },
+  "stats": {
+    "buildingsCount": 3095,
+    "buildingsMidCount": 2533,
+    "landmarkCutouts": 562,
+    "landmarksCount": 562,
+    "landmarkBuildingsCount": 562,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 1487,
+      "dsm": 64,
+      "typology": 1544
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 638,
+      "tech_headquarters": 146,
+      "residential_balcony_tower": 689,
+      "financial_gold_tower": 128,
+      "academic_campus": 59,
+      "industrial_depot": 866,
+      "jiangnan_heritage": 7
+    },
+    "maxBuildingHeightM": 240.0,
+    "elevationRangeM": [
+      -0.55,
+      521.26
+    ],
+    "bytes": {
+      "terrainLow": 535136,
+      "terrainMid": 3645952,
+      "water": 1982352,
+      "roads": 5082356,
+      "buildingsLow": 8432472,
+      "buildingsMid": 16560276
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 47229,
+      "roads": 83500,
+      "buildingsLow": 93482,
+      "buildingsMid": 229762
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,102 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
+      "notes": "100% >100m towers (424) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}
