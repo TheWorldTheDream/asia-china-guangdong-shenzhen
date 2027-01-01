@@ -2,15 +2,16 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440307-longgang-lm-949277643",
   "slug": "longgang-lm-949277643",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/longgang",
   "adcode": "440307",
   "name": "友信冷冻食品城",
-  "nameEn": "Longgang Urban Landmark (949277643)",
-  "category": "commercial_landmark",
+  "nameEn": "Building 949277643",
+  "category": "masonry_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 114.123231,
+    "lon": 114.1232306,
     "lat": 22.663221,
     "baseAltM": 81.78,
     "yawDeg": 22.05,
@@ -21,18 +22,17 @@
   },
   "architecturalAudit": {
     "officialName": "友信冷冻食品城",
-    "officialNameEn": "Longgang Urban Landmark (949277643)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 29.3,
+    "officialNameEn": "Building 949277643",
+    "architect": "未核实",
     "architecturalHeightM": 30.8,
-    "floors": 8,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "Retained previous compiler estimate; no mapped reliable architectural height.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（174.1m × 107.5m）与高度（30.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/949277643 mapped exterior outline and any courtyard holes retained; height 30.80m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/9). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/949277643",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-      "https://www.skyscrapercenter.com/city/shenzhen"
+      "https://www.openstreetmap.org/way/949277643"
     ],
-    "photoReferences": [
-      {
-        "title": "友信冷冻食品城 — Architectural & Footprint Verification (way/949277643)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-        "sourceUrl": "https://www.openstreetmap.org/way/949277643",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 友信冷冻食品城 at (114.12323°E, 22.66322°N), height 30.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "友信冷冻食品城 — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 友信冷冻食品城.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/longgang-lm-949277643.glb",
     "regionPath": "asia/china/guangdong/shenzhen/longgang/landmarks/longgang-lm-949277643.glb",
-    "sha256": "a389531458b305a1113201a520bcfe3d38bb686aaf05f73f5b293218327b6746",
-    "bytes": 85692,
-    "vertices": 1758,
-    "triangles": 966,
-    "primitives": 12,
+    "sha256": "ab8280e4af41655b1c0c5e3402fbc8a3b19905b27a314fdf9571d611bad351c1",
+    "bytes": 43596,
+    "vertices": 954,
+    "triangles": 472,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_teal",
-      "mat_glass_clear_structural",
       "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Shenzhen Subagent",
-    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T18:40:36Z"
+    "verifiedAt": "2027-01-01T01:51:18Z"
   }
 }

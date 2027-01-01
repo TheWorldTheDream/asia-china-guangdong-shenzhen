@@ -1,0 +1,17 @@
+{
+  "source": "raw-sources/shenzhen/luohu/osm.zip",
+  "sourceSHA256": "82874702de3554f6ec64a08bcce13f8e23c1e423ce0224535237e9497600daf0",
+  "removed": [
+    {
+      "source": "way/12717545911",
+      "reason": "same-shaft",
+      "retainedBy": "1420237956"
+    },
+    {
+      "source": "way/12717545912",
+      "reason": "same-shaft",
+      "retainedBy": "1420237955"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district luohu --apply"
+}

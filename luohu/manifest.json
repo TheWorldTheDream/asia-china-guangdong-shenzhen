@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v6-bfb218d2f2af",
+  "buildId": "hydro-766a816a2c00",
   "id": "asia/china/guangdong/shenzhen/luohu",
   "adcode": "440303",
   "name": "深圳市罗湖区（蔡屋围京基100 · 地王大厦 · 国贸 · 梧桐山）",
@@ -81,19 +81,19 @@
     }
   },
   "stats": {
-    "buildingsCount": 3088,
-    "buildingsMidCount": 2828,
-    "landmarkCutouts": 260,
-    "landmarksCount": 256,
-    "landmarkBuildingsCount": 256,
+    "buildingsCount": 3086,
+    "buildingsMidCount": 2829,
+    "landmarkCutouts": 257,
+    "landmarksCount": 254,
+    "landmarkBuildingsCount": 254,
     "unmodeledOver100mCount": 0,
     "heightSources": {
-      "osm": 1155,
+      "osm": 1153,
       "dsm": 149,
       "typology": 1784
     },
     "buildingArchetypes": {
-      "residential_balcony_tower": 1415,
+      "residential_balcony_tower": 1416,
       "academic_campus": 237,
       "modern_curtain_tower": 927,
       "financial_gold_tower": 79,
@@ -107,21 +107,26 @@
       889.66
     ],
     "bytes": {
-      "terrainLow": 535140,
-      "terrainMid": 3645948,
-      "water": 778020,
+      "terrainLow": 1444248,
+      "terrainMid": 5373836,
+      "water": 1838060,
       "roads": 6583944,
-      "buildingsLow": 9357828,
-      "buildingsMid": 18817864
+      "buildingsLow": 9351732,
+      "buildingsMid": 18820104
     },
     "triangles": {
-      "terrainLow": 15470,
-      "terrainMid": 106594,
-      "water": 18196,
+      "terrainLow": 42139,
+      "terrainMid": 157455,
+      "water": 39193,
       "roads": 109984,
-      "buildingsLow": 104338,
-      "buildingsMid": 261931
-    }
+      "buildingsLow": 104270,
+      "buildingsMid": 261965
+    },
+    "footprintDuplicatesResolved": 2,
+    "recentPhotoVerifiedLandmarksCount": 0,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "legacyPhotoAuditPendingCount": 2,
+    "proceduralLandmarksCount": 252
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
   "attribution": [
@@ -132,10 +137,24 @@
       "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,101 building footprints."
     },
     {
-      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
-      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
       "url": "https://registry.opendata.aws/terrain-tiles/",
-      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 17.65,
+      "gridSize": [
+        251,
+        220
+      ],
+      "gridSpacingApproxM": [
+        68.48,
+        54.87
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.35–2850 m, low water-mask cells below 4.5 m set to 0.45 m, then rounded to 0.01 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred.",
+      "landCoverMethod": "Classification derived from OpenStreetMap water, roads and buildings, elevation and local vegetation rules."
     },
     {
       "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
@@ -143,5 +162,29 @@
       "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
       "notes": "100% >100m towers (229) and city-representative landmarks refined to LoD3."
     }
-  ]
+  ],
+  "waterModel": {
+    "source": "OpenStreetMap water polygons and open waterways (ODbL-1.0)",
+    "method": "Union of mapped banks preserving holes. Missing open canal or river widths estimated along mapped lines. Raster classes never extend the water boundary.",
+    "mappedAreaM2": 199537011.99,
+    "surfaceAreaM2": 199730409.68,
+    "elevationMethod": "Local DEM estimates with gradient-limited connecting reaches. Level lake and reservoir stages use interior samples or a local fallback. TIN shoreline controls and triangle intersection constraints maintain 0.08 m minimum terrain clearance at both LODs. Not bathymetry or live tide.",
+    "stageReferences": {
+      "seaDatumM": 0.0
+    },
+    "rangeM": [
+      0.0,
+      499.4123
+    ],
+    "navigation": {
+      "points": 82,
+      "method": "One continuous mapped river, ferry or configured route using a nominal 52 m inward bank buffer. Heights sampled on the rendered triangles. Empty if no qualifying route."
+    },
+    "shorelineSimplificationM": {
+      "detailed": 0.75,
+      "context": 6.0,
+      "additional": 0.0
+    },
+    "contextMinimumAreaM2": 150
+  }
 }

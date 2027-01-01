@@ -2,15 +2,16 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440304-futian-lm-1429423868",
   "slug": "futian-lm-1429423868",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/futian",
   "adcode": "440304",
   "name": "C栋",
-  "nameEn": "Futian 150m High-Rise (1429423868)",
+  "nameEn": "Building 1429423868",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 114.024944,
+    "lon": 114.0249435,
     "lat": 22.526536,
     "baseAltM": 11.1,
     "yawDeg": 236.72,
@@ -21,18 +22,17 @@
   },
   "architecturalAudit": {
     "officialName": "C栋",
-    "officialNameEn": "Futian 150m High-Rise (1429423868)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 142.9,
+    "officialNameEn": "Building 1429423868",
+    "architect": "未核实",
     "architecturalHeightM": 150.4,
-    "floors": 39,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 150.4m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM way/1429423868 mapped exterior outline and any courtyard holes retained; height 150.40m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 13/47). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/1429423868",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-      "https://www.skyscrapercenter.com/city/shenzhen"
+      "https://www.openstreetmap.org/way/1429423868"
     ],
-    "photoReferences": [
-      {
-        "title": "C栋 — Architectural & Footprint Verification (way/1429423868)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-        "sourceUrl": "https://www.openstreetmap.org/way/1429423868",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified C栋 at (114.02494°E, 22.52654°N), height 150.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "C栋 — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for C栋.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/futian-lm-1429423868.glb",
     "regionPath": "asia/china/guangdong/shenzhen/futian/landmarks/futian-lm-1429423868.glb",
-    "sha256": "e4bc02f75a7fd9811c89e372d5b3fecf9b93961ec558e6d6f7969c569e5ede54",
-    "bytes": 41720,
-    "vertices": 622,
-    "triangles": 398,
-    "primitives": 11,
+    "sha256": "df78f1ea260c6073c1ed8d2f410ad53477e492c5e214d60f452f8ffa32737ae0",
+    "bytes": 59360,
+    "vertices": 1368,
+    "triangles": 676,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_modern",
-      "mat_glass_curtain_sky",
       "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Shenzhen Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T18:40:36Z"
+    "verifiedAt": "2027-01-01T01:51:18Z"
   }
 }

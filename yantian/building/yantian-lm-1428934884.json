@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440308-yantian-lm-1428934884",
   "slug": "yantian-lm-1428934884",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/yantian",
   "adcode": "440308",
-  "name": "盐田200米超高层地标 (1428934884)",
-  "nameEn": "Yantian 200m High-Rise (1428934884)",
+  "name": "yantian 建筑 (1428934884)",
+  "nameEn": "Building 1428934884",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 114.261049,
-    "lat": 22.586234,
+    "lon": 114.2610489,
+    "lat": 22.5862339,
     "baseAltM": 8.14,
     "yawDeg": 34.81,
     "cutoutRadiusM": 0.0,
@@ -20,19 +21,18 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "盐田200米超高层地标 (1428934884)",
-    "officialNameEn": "Yantian 200m High-Rise (1428934884)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 190.0,
+    "officialName": "yantian 建筑 (1428934884)",
+    "officialNameEn": "Building 1428934884",
+    "architect": "未核实",
     "architecturalHeightM": 200.0,
-    "floors": 51,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "The mapped OSM height tag; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 200.0m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM way/1428934884 mapped exterior outline and any courtyard holes retained; height 200.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 5/58). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/1428934884",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-      "https://www.skyscrapercenter.com/city/shenzhen"
+      "https://www.openstreetmap.org/way/1428934884"
     ],
-    "photoReferences": [
-      {
-        "title": "盐田200米超高层地标 (1428934884) — Architectural & Footprint Verification (way/1428934884)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-        "sourceUrl": "https://www.openstreetmap.org/way/1428934884",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 盐田200米超高层地标 (1428934884) at (114.26105°E, 22.58623°N), height 200.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "盐田200米超高层地标 (1428934884) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 盐田200米超高层地标 (1428934884).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/yantian-lm-1428934884.glb",
     "regionPath": "asia/china/guangdong/shenzhen/yantian/landmarks/yantian-lm-1428934884.glb",
-    "sha256": "93cdcac4b58cea5683a02967ad38573f0c94131e7430be758eadecdae0c20eb2",
-    "bytes": 43252,
-    "vertices": 662,
-    "triangles": 418,
-    "primitives": 11,
+    "sha256": "b79bee6c7636901240e59f786d13facda0b92b3d3b58826fd867f3fb6b79fca0",
+    "bytes": 95616,
+    "vertices": 2328,
+    "triangles": 1140,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_balcony",
-      "mat_glass_curtain_sky",
       "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Shenzhen Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T18:40:36Z"
+    "verifiedAt": "2027-01-01T01:51:17Z"
   }
 }

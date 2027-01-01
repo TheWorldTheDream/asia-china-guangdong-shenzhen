@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440305-china-resources-spring-bamboo",
   "slug": "china-resources-spring-bamboo",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/guangdong/shenzhen/nanshan",
   "adcode": "440305",
   "name": "中国华润大厦（春笋）",
@@ -45,7 +46,9 @@
       "https://commons.wikimedia.org/wiki/Category:China_Resources_Headquarters",
       "https://www.skyscrapercenter.com/building/china-resources-tower/11517"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "中国华润大厦（春笋） — Architectural & Footprint Verification (way/529272473)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:China_Resources_Headquarters",

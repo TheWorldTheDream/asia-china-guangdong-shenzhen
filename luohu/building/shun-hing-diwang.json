@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440303-shun-hing-diwang",
   "slug": "shun-hing-diwang",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/guangdong/shenzhen/luohu",
   "adcode": "440303",
   "name": "地王大厦（信兴广场）",
@@ -46,7 +47,9 @@
       "https://commons.wikimedia.org/wiki/Category:Shun_Hing_Square",
       "https://www.skyscrapercenter.com/building/shun-hing-square/238"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "地王大厦（信兴广场） — Architectural & Footprint Verification (way/64601041)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shun_Hing_Square",

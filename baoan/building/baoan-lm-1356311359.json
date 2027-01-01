@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440306-baoan-lm-1356311359",
   "slug": "baoan-lm-1356311359",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/baoan",
   "adcode": "440306",
-  "name": "宝安精品建筑 (1356311359)",
-  "nameEn": "Bao'an Urban Landmark (1356311359)",
-  "category": "commercial_landmark",
+  "name": "baoan 建筑 (1356311359)",
+  "nameEn": "Building 1356311359",
+  "category": "masonry_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.826861,
-    "lat": 22.617906,
+    "lon": 113.8268606,
+    "lat": 22.6179058,
     "baseAltM": 2.3,
     "yawDeg": 90.0,
     "cutoutRadiusM": 0.0,
@@ -20,19 +21,18 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "宝安精品建筑 (1356311359)",
-    "officialNameEn": "Bao'an Urban Landmark (1356311359)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 25.4,
+    "officialName": "baoan 建筑 (1356311359)",
+    "officialNameEn": "Building 1356311359",
+    "architect": "未核实",
     "architecturalHeightM": 26.7,
-    "floors": 7,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "Retained previous compiler estimate; no mapped reliable architectural height.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（260.0m × 220.0m）与高度（26.7m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/1356311359 mapped exterior outline and any courtyard holes retained; height 26.70m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 8/8). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/1356311359",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-      "https://www.skyscrapercenter.com/city/shenzhen"
+      "https://www.openstreetmap.org/way/1356311359"
     ],
-    "photoReferences": [
-      {
-        "title": "宝安精品建筑 (1356311359) — Architectural & Footprint Verification (way/1356311359)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-        "sourceUrl": "https://www.openstreetmap.org/way/1356311359",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 宝安精品建筑 (1356311359) at (113.82686°E, 22.61791°N), height 26.7m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "宝安精品建筑 (1356311359) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 宝安精品建筑 (1356311359).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/baoan-lm-1356311359.glb",
     "regionPath": "asia/china/guangdong/shenzhen/baoan/landmarks/baoan-lm-1356311359.glb",
-    "sha256": "9db40d3f6cb6d5c6b214a82477c11865c8e1e31e860f6b067a5a4d9bf088cd60",
-    "bytes": 82028,
-    "vertices": 1678,
-    "triangles": 926,
-    "primitives": 12,
+    "sha256": "86405ff29a399e1aca525fb1df6e9c04c9b322bb1cea42e73bd954691ea1adbe",
+    "bytes": 35660,
+    "vertices": 744,
+    "triangles": 368,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_charcoal",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Shenzhen Subagent",
-    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T18:40:36Z"
+    "verifiedAt": "2027-01-01T01:51:17Z"
   }
 }

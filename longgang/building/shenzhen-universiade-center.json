@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440307-shenzhen-universiade-center",
   "slug": "shenzhen-universiade-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/longgang",
   "adcode": "440307",
   "name": "深圳大运中心“水晶石”体育场馆群",
@@ -50,7 +51,9 @@
       "https://www.openstreetmap.org/way/3220465",
       "https://commons.wikimedia.org/wiki/Category:Shenzhen_Universiade_Sports_Centre"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "深圳大运中心“水晶石”体育场馆群 — Architectural & Footprint Verification (way/3220465)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_Universiade_Sports_Centre",

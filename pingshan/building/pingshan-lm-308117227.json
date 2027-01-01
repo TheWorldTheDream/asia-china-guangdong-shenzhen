@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440310-pingshan-lm-308117227",
   "slug": "pingshan-lm-308117227",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/pingshan",
   "adcode": "440310",
   "name": "D30#",
   "nameEn": "D30#",
-  "category": "cylindrical_tower",
+  "category": "industrial_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 114.356356,
-    "lat": 22.678783,
+    "lon": 114.3563559,
+    "lat": 22.6787827,
     "baseAltM": 44.72,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -22,17 +23,16 @@
   "architecturalAudit": {
     "officialName": "D30#",
     "officialNameEn": "D30#",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 22.8,
+    "architect": "未核实",
     "architecturalHeightM": 24.0,
-    "floors": 6,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "Retained previous compiler estimate; no mapped reliable architectural height.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 229.3m × 高 24.0m，绝无单侧背向剔除空洞）",
-      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+      "OSM way/308117227 mapped exterior outline and any courtyard holes retained; height 24.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 5/5). Individual facade, roof type, entrances, structure and lighting are unverified."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,57 +41,35 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/308117227",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-      "https://www.skyscrapercenter.com/city/shenzhen"
+      "https://www.openstreetmap.org/way/308117227"
     ],
-    "photoReferences": [
-      {
-        "title": "D30# — Architectural & Footprint Verification (way/308117227)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Shenzhen",
-        "sourceUrl": "https://www.openstreetmap.org/way/308117227",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified D30# at (114.35636°E, 22.67878°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "D30# — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/shenzhen",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for D30#.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/pingshan-lm-308117227.glb",
     "regionPath": "asia/china/guangdong/shenzhen/pingshan/landmarks/pingshan-lm-308117227.glb",
-    "sha256": "8a446fbec8e7a9707fea1878a0ec1d97186c30876a2671628a36bc73ab2f217d",
-    "bytes": 79376,
-    "vertices": 1328,
-    "triangles": 1832,
-    "primitives": 10,
+    "sha256": "5e934e61d61083bd4197b1d8fa63cbd7256a38562c51075dd435bd1e5b30ab31",
+    "bytes": 31560,
+    "vertices": 636,
+    "triangles": 316,
+    "primitives": 5,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_charcoal",
+      "mat_metal_anodized_silver",
       "mat_glass_clear_structural",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_concrete_architectural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Shenzhen Subagent",
-    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; industrial_procedural)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T18:40:36Z"
+    "verifiedAt": "2027-01-01T01:51:20Z"
   }
 }

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440304-shenzhen-civic-center",
   "slug": "shenzhen-civic-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/guangdong/shenzhen/futian",
   "adcode": "440304",
   "name": "深圳市民中心（大鹏展翅）",
@@ -44,7 +45,9 @@
       "https://www.openstreetmap.org/way/10837975",
       "https://commons.wikimedia.org/wiki/Category:Shenzhen_Civic_Center"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "深圳市民中心（大鹏展翅） — Architectural & Footprint Verification (way/10837975)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_Civic_Center",

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440343-dapeng-fortress-south-gate",
   "slug": "dapeng-fortress-south-gate",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/dapeng",
   "adcode": "440343",
   "name": "大鹏所城南门城楼（鹏城之源）",
@@ -45,7 +46,9 @@
       "https://www.openstreetmap.org/way/564236830",
       "https://commons.wikimedia.org/wiki/Category:Dapeng_Fortress"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "大鹏所城南门城楼（鹏城之源） — Architectural & Footprint Verification (way/564236830)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Dapeng_Fortress",

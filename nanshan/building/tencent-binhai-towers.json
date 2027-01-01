@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440305-tencent-binhai-towers",
   "slug": "tencent-binhai-towers",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/nanshan",
   "adcode": "440305",
   "name": "腾讯滨海大厦（双塔三连桥）",
@@ -48,7 +49,9 @@
       "https://commons.wikimedia.org/wiki/Category:Tencent_Binhai_Mansion",
       "https://www.skyscrapercenter.com/building/tencent-coastal-tower-1/14289"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "腾讯滨海大厦（双塔三连桥） — Architectural & Footprint Verification (way/694152192)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Tencent_Binhai_Mansion",

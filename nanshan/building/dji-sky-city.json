@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440305-dji-sky-city",
   "slug": "dji-sky-city",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/nanshan",
   "adcode": "440305",
   "name": "大疆天空之城总部双塔",
@@ -46,7 +47,9 @@
       "https://commons.wikimedia.org/wiki/Category:DJI_Sky_City",
       "https://www.skyscrapercenter.com/building/dji-sky-city-tower-1/31802"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "大疆天空之城总部双塔 — Architectural & Footprint Verification (way/1598742515)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:DJI_Sky_City",

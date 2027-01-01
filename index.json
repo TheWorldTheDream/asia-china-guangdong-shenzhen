@@ -4,129 +4,18 @@
   "name": "深圳市",
   "nameEn": "Shenzhen",
   "repo": "TheWorldTheDream/asia-china-guangdong-shenzhen",
-  "updatedAt": "2026-12-31T18:40:36Z",
+  "updatedAt": "2027-01-01T02:09:25.749Z",
   "summary": {
     "districtsCount": 10,
-    "buildingsCount": 28396,
-    "landmarksCount": 4618,
-    "unmodeledOver100mCount": 0
+    "buildingsCount": 28389,
+    "landmarksCount": 4612,
+    "unmodeledOver100mCount": 0,
+    "recentPhotoVerifiedLandmarksCount": 0,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "legacyPhotoAuditPendingCount": 9,
+    "proceduralLandmarksCount": 4603
   },
   "districts": [
-    {
-      "id": "asia/china/guangdong/shenzhen/futian",
-      "district": "futian",
-      "adcode": "440304",
-      "name": "深圳市福田区（平安金融中心CBD · 市民中心 · 香蜜湖 · 河套）",
-      "nameEn": "Futian District, Shenzhen (Ping An Finance Centre CBD · Civic Center · Xiangmihu · Hetao)",
-      "bounds": [
-        113.98057,
-        22.494,
-        114.118,
-        22.59
-      ],
-      "origin": {
-        "lon": 114.0558,
-        "lat": 22.5342,
-        "altM": 0.0
-      },
-      "buildingsCount": 3097,
-      "landmarksCount": 636,
-      "landmarkBuildingsCount": 636,
-      "landmarkRatioPct": 20.54,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/guangdong/shenzhen/nanshan",
-      "district": "nanshan",
-      "adcode": "440305",
-      "name": "深圳市南山区（深圳湾超级总部 · 后海春笋 · 前海 · 科技园）",
-      "nameEn": "Nanshan District, Shenzhen (Shenzhen Bay Super HQ · Houhai Spring Bamboo · Qianhai · Hi-Tech Park)",
-      "bounds": [
-        113.86,
-        22.46365,
-        114.02318,
-        22.64892
-      ],
-      "origin": {
-        "lon": 113.9435,
-        "lat": 22.518,
-        "altM": 0.0
-      },
-      "buildingsCount": 3100,
-      "landmarksCount": 920,
-      "landmarkBuildingsCount": 920,
-      "landmarkRatioPct": 29.68,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/guangdong/shenzhen/luohu",
-      "district": "luohu",
-      "adcode": "440303",
-      "name": "深圳市罗湖区（蔡屋围京基100 · 地王大厦 · 国贸 · 梧桐山）",
-      "nameEn": "Luohu District, Shenzhen (Caiwuwei KK100 · Shun Hing Diwang · Guomao · Wutong Mountain)",
-      "bounds": [
-        114.06287,
-        22.517,
-        114.23,
-        22.626
-      ],
-      "origin": {
-        "lon": 114.1065,
-        "lat": 22.5435,
-        "altM": 0.0
-      },
-      "buildingsCount": 3088,
-      "landmarksCount": 256,
-      "landmarkBuildingsCount": 256,
-      "landmarkRatioPct": 8.29,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/guangdong/shenzhen/yantian",
-      "district": "yantian",
-      "adcode": "440308",
-      "name": "深圳市盐田区（盐田国际集装箱港 · 大小梅沙海滨 · 东部华侨城）",
-      "nameEn": "Yantian District, Shenzhen (Yantian International Container Port · Dameisha Beach · OCT East)",
-      "bounds": [
-        114.197,
-        22.53324,
-        114.363,
-        22.66184
-      ],
-      "origin": {
-        "lon": 114.2365,
-        "lat": 22.558,
-        "altM": 0.0
-      },
-      "buildingsCount": 1492,
-      "landmarksCount": 128,
-      "landmarkBuildingsCount": 128,
-      "landmarkRatioPct": 8.58,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/guangdong/shenzhen/longhua",
-      "district": "longhua",
-      "adcode": "440309",
-      "name": "深圳市龙华区（深圳北站商务中心 · 观澜）",
-      "nameEn": "Longhua District, Shenzhen (Shenzhen North HSR CBD · Guanlan)",
-      "bounds": [
-        113.95855,
-        22.58344,
-        114.116,
-        22.783
-      ],
-      "origin": {
-        "lon": 114.029,
-        "lat": 22.6095,
-        "altM": 0.0
-      },
-      "buildingsCount": 3094,
-      "landmarksCount": 584,
-      "landmarkBuildingsCount": 584,
-      "landmarkRatioPct": 18.88,
-      "unmodeledOver100mCount": 0
-    },
     {
       "id": "asia/china/guangdong/shenzhen/baoan",
       "district": "baoan",
@@ -142,59 +31,17 @@
       "origin": {
         "lon": 113.8825,
         "lat": 22.5515,
-        "altM": 0.0
+        "altM": 0
       },
       "buildingsCount": 3095,
       "landmarksCount": 562,
       "landmarkBuildingsCount": 562,
       "landmarkRatioPct": 18.16,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/guangdong/shenzhen/guangming",
-      "district": "guangming",
-      "adcode": "440311",
-      "name": "深圳市光明区（光明科学城 · 文化艺术中心）",
-      "nameEn": "Guangming District, Shenzhen (Guangming Science City · Culture & Art Center)",
-      "bounds": [
-        113.84667,
-        22.68779,
-        114.05294,
-        22.863
-      ],
-      "origin": {
-        "lon": 113.936,
-        "lat": 22.7485,
-        "altM": 0.0
-      },
-      "buildingsCount": 2559,
-      "landmarksCount": 383,
-      "landmarkBuildingsCount": 383,
-      "landmarkRatioPct": 14.97,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/guangdong/shenzhen/pingshan",
-      "district": "pingshan",
-      "adcode": "440310",
-      "name": "深圳市坪山区（燕子湖会展中心 · 新能源智造基地）",
-      "nameEn": "Pingshan District, Shenzhen (Yanzihu Convention Center · NEV Smart Manufacturing Base)",
-      "bounds": [
-        114.25801,
-        22.6235,
-        114.463,
-        22.79634
-      ],
-      "origin": {
-        "lon": 114.3465,
-        "lat": 22.6915,
-        "altM": 0.0
-      },
-      "buildingsCount": 2692,
-      "landmarksCount": 416,
-      "landmarkBuildingsCount": 416,
-      "landmarkRatioPct": 15.45,
-      "unmodeledOver100mCount": 0
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 2,
+      "proceduralLandmarksCount": 560
     },
     {
       "id": "asia/china/guangdong/shenzhen/dapeng",
@@ -211,13 +58,71 @@
       "origin": {
         "lon": 114.475,
         "lat": 22.595,
-        "altM": 0.0
+        "altM": 0
       },
       "buildingsCount": 3096,
       "landmarksCount": 177,
       "landmarkBuildingsCount": 177,
       "landmarkRatioPct": 5.72,
-      "unmodeledOver100mCount": 0
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 177
+    },
+    {
+      "id": "asia/china/guangdong/shenzhen/futian",
+      "district": "futian",
+      "adcode": "440304",
+      "name": "深圳市福田区（平安金融中心CBD · 市民中心 · 香蜜湖 · 河套）",
+      "nameEn": "Futian District, Shenzhen (Ping An Finance Centre CBD · Civic Center · Xiangmihu · Hetao)",
+      "bounds": [
+        113.98057,
+        22.494,
+        114.118,
+        22.59
+      ],
+      "origin": {
+        "lon": 114.0558,
+        "lat": 22.5342,
+        "altM": 0
+      },
+      "buildingsCount": 3093,
+      "landmarksCount": 632,
+      "landmarkBuildingsCount": 632,
+      "landmarkRatioPct": 20.43,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 2,
+      "proceduralLandmarksCount": 630
+    },
+    {
+      "id": "asia/china/guangdong/shenzhen/guangming",
+      "district": "guangming",
+      "adcode": "440311",
+      "name": "深圳市光明区（光明科学城 · 文化艺术中心）",
+      "nameEn": "Guangming District, Shenzhen (Guangming Science City · Culture & Art Center)",
+      "bounds": [
+        113.84667,
+        22.68779,
+        114.05294,
+        22.863
+      ],
+      "origin": {
+        "lon": 113.936,
+        "lat": 22.7485,
+        "altM": 0
+      },
+      "buildingsCount": 2559,
+      "landmarksCount": 383,
+      "landmarkBuildingsCount": 383,
+      "landmarkRatioPct": 14.97,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 1,
+      "proceduralLandmarksCount": 382
     },
     {
       "id": "asia/china/guangdong/shenzhen/longgang",
@@ -234,13 +139,152 @@
       "origin": {
         "lon": 114.2465,
         "lat": 22.7195,
-        "altM": 0.0
+        "altM": 0
       },
       "buildingsCount": 3083,
       "landmarksCount": 556,
       "landmarkBuildingsCount": 556,
       "landmarkRatioPct": 18.03,
-      "unmodeledOver100mCount": 0
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 556
+    },
+    {
+      "id": "asia/china/guangdong/shenzhen/longhua",
+      "district": "longhua",
+      "adcode": "440309",
+      "name": "深圳市龙华区（深圳北站商务中心 · 观澜）",
+      "nameEn": "Longhua District, Shenzhen (Shenzhen North HSR CBD · Guanlan)",
+      "bounds": [
+        113.95855,
+        22.58344,
+        114.116,
+        22.783
+      ],
+      "origin": {
+        "lon": 114.029,
+        "lat": 22.6095,
+        "altM": 0
+      },
+      "buildingsCount": 3094,
+      "landmarksCount": 584,
+      "landmarkBuildingsCount": 584,
+      "landmarkRatioPct": 18.88,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 584
+    },
+    {
+      "id": "asia/china/guangdong/shenzhen/luohu",
+      "district": "luohu",
+      "adcode": "440303",
+      "name": "深圳市罗湖区（蔡屋围京基100 · 地王大厦 · 国贸 · 梧桐山）",
+      "nameEn": "Luohu District, Shenzhen (Caiwuwei KK100 · Shun Hing Diwang · Guomao · Wutong Mountain)",
+      "bounds": [
+        114.06287,
+        22.517,
+        114.23,
+        22.626
+      ],
+      "origin": {
+        "lon": 114.1065,
+        "lat": 22.5435,
+        "altM": 0
+      },
+      "buildingsCount": 3086,
+      "landmarksCount": 254,
+      "landmarkBuildingsCount": 254,
+      "landmarkRatioPct": 8.23,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 2,
+      "proceduralLandmarksCount": 252
+    },
+    {
+      "id": "asia/china/guangdong/shenzhen/nanshan",
+      "district": "nanshan",
+      "adcode": "440305",
+      "name": "深圳市南山区（深圳湾超级总部 · 后海春笋 · 前海 · 科技园）",
+      "nameEn": "Nanshan District, Shenzhen (Shenzhen Bay Super HQ · Houhai Spring Bamboo · Qianhai · Hi-Tech Park)",
+      "bounds": [
+        113.86,
+        22.46365,
+        114.02318,
+        22.64892
+      ],
+      "origin": {
+        "lon": 113.9435,
+        "lat": 22.518,
+        "altM": 0
+      },
+      "buildingsCount": 3099,
+      "landmarksCount": 920,
+      "landmarkBuildingsCount": 920,
+      "landmarkRatioPct": 29.69,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 2,
+      "proceduralLandmarksCount": 918
+    },
+    {
+      "id": "asia/china/guangdong/shenzhen/pingshan",
+      "district": "pingshan",
+      "adcode": "440310",
+      "name": "深圳市坪山区（燕子湖会展中心 · 新能源智造基地）",
+      "nameEn": "Pingshan District, Shenzhen (Yanzihu Convention Center · NEV Smart Manufacturing Base)",
+      "bounds": [
+        114.25801,
+        22.6235,
+        114.463,
+        22.79634
+      ],
+      "origin": {
+        "lon": 114.3465,
+        "lat": 22.6915,
+        "altM": 0
+      },
+      "buildingsCount": 2692,
+      "landmarksCount": 416,
+      "landmarkBuildingsCount": 416,
+      "landmarkRatioPct": 15.45,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 416
+    },
+    {
+      "id": "asia/china/guangdong/shenzhen/yantian",
+      "district": "yantian",
+      "adcode": "440308",
+      "name": "深圳市盐田区（盐田国际集装箱港 · 大小梅沙海滨 · 东部华侨城）",
+      "nameEn": "Yantian District, Shenzhen (Yantian International Container Port · Dameisha Beach · OCT East)",
+      "bounds": [
+        114.197,
+        22.53324,
+        114.363,
+        22.66184
+      ],
+      "origin": {
+        "lon": 114.2365,
+        "lat": 22.558,
+        "altM": 0
+      },
+      "buildingsCount": 1492,
+      "landmarksCount": 128,
+      "landmarkBuildingsCount": 128,
+      "landmarkRatioPct": 8.58,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 128
     }
   ]
 }

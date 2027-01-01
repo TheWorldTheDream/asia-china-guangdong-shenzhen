@@ -4,8 +4,8 @@
   "tier": "LoD1+LoD2-Batch",
   "regionId": "asia/china/guangdong/shenzhen/luohu",
   "adcode": "440303",
-  "name": "深圳市罗湖区（蔡屋围京基100 · 地王大厦 · 国贸 · 梧桐山） 3,088 栋开源矢量三维化建筑群",
-  "nameEn": "Luohu District, Shenzhen (Caiwuwei KK100 · Shun Hing Diwang · Guomao · Wutong Mountain) 3,088 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "name": "深圳市罗湖区（蔡屋围京基100 · 地王大厦 · 国贸 · 梧桐山） 3,086 栋开源矢量三维化建筑群",
+  "nameEn": "Luohu District, Shenzhen (Caiwuwei KK100 · Shun Hing Diwang · Guomao · Wutong Mountain) 3,086 Open-Data 3D Buildings (LoD1 & LoD2)",
   "bounds": [
     114.06287,
     22.517,
@@ -13,11 +13,11 @@
     22.626
   ],
   "buildingCounts": {
-    "lod1Total": 3088,
-    "lod2WithLandmarkCutouts": 2828,
-    "landmarkCutoutsExcluded": 260,
+    "lod1Total": 3086,
+    "lod2WithLandmarkCutouts": 2829,
+    "landmarkCutoutsExcluded": 257,
     "heightInferenceBreakdown": {
-      "osm": 1155,
+      "osm": 1153,
       "dsm": 149,
       "typology": 1784
     },
@@ -31,10 +31,24 @@
       "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,101 building footprints."
     },
     {
-      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
-      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
       "url": "https://registry.opendata.aws/terrain-tiles/",
-      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 17.65,
+      "gridSize": [
+        251,
+        220
+      ],
+      "gridSpacingApproxM": [
+        68.48,
+        54.87
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.35–2850 m, low water-mask cells below 4.5 m set to 0.45 m, then rounded to 0.01 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred.",
+      "landCoverMethod": "Classification derived from OpenStreetMap water, roads and buildings, elevation and local vegetation rules."
     },
     {
       "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
@@ -46,10 +60,10 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "e75b6afeeac03fbcbf0fe783cb167e2949ad7031a27d09aba2da52f4fe708d90",
-      "bytes": 9357828,
-      "vertices": 184190,
-      "triangles": 104338,
+      "sha256": "2f28eb0fd4bb8b0640309247ff06b1a508ee95e4be3154b07eb8134b7973ab05",
+      "bytes": 9351732,
+      "vertices": 184070,
+      "triangles": 104270,
       "primitives": 1,
       "materialSlots": [
         "buildings_lod1_massing"
@@ -58,10 +72,10 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "0ab6e573583a24904a46c832b265d63a196faa0d0db02a0c442591592bc51de9",
-      "bytes": 18817864,
-      "vertices": 488965,
-      "triangles": 261931,
+      "sha256": "9c77395b5d8aca7414a07b20e366f01d8ef78aa51458a10dd980c618512805dc",
+      "bytes": 18820104,
+      "vertices": 489033,
+      "triangles": 261965,
       "primitives": 16,
       "materialSlots": [
         "mat_glass_curtain_sky",
@@ -84,5 +98,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T18:40:36Z"
+  "verifiedAt": "2027-01-01T02:09:19Z"
 }

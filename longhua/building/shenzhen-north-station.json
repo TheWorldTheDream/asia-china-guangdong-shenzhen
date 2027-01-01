@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440309-shenzhen-north-station",
   "slug": "shenzhen-north-station",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/longhua",
   "adcode": "440309",
   "name": "深圳北站高铁综合交通枢纽",
@@ -45,7 +46,9 @@
       "https://www.openstreetmap.org/way/1212433645",
       "https://commons.wikimedia.org/wiki/Category:Shenzhen_North_Railway_Station"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "深圳北站高铁综合交通枢纽 — Architectural & Footprint Verification (way/1212433645)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_North_Railway_Station",

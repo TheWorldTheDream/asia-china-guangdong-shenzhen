@@ -1,0 +1,27 @@
+{
+  "source": "raw-sources/shenzhen/futian/osm.zip",
+  "sourceSHA256": "969f58c959963c216ef4dc4cdfe200351ec397cdf7852661d2824b8f06850929",
+  "removed": [
+    {
+      "source": "way/2459781651",
+      "reason": "same-shaft",
+      "retainedBy": "345409515"
+    },
+    {
+      "source": "way/2459781652",
+      "reason": "same-shaft",
+      "retainedBy": "345409512"
+    },
+    {
+      "source": "way/2459781653",
+      "reason": "same-shaft",
+      "retainedBy": "345409513"
+    },
+    {
+      "source": "way/2459781654",
+      "reason": "same-shaft",
+      "retainedBy": "345409514"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district futian --apply"
+}

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440306-shenzhen-baoan-airport-t3",
   "slug": "shenzhen-baoan-airport-t3",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/guangdong/shenzhen/baoan",
   "adcode": "440306",
   "name": "深圳宝安国际机场 T3 航站楼",
@@ -44,7 +45,9 @@
       "https://www.openstreetmap.org/way/23116771",
       "https://commons.wikimedia.org/wiki/Category:Shenzhen_Bao%27an_International_Airport_Terminal_3"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "深圳宝安国际机场 T3 航站楼 — Architectural & Footprint Verification (way/23116771)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_Bao%27an_International_Airport_Terminal_3",

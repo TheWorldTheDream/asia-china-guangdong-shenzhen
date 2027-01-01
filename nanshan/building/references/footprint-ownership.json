@@ -1,0 +1,12 @@
+{
+  "source": "raw-sources/shenzhen/nanshan/osm.zip",
+  "sourceSHA256": "dafb4d030fb24239e8961f5310bc39b6effb7685daa147b0c9e9f9ffe62ce1a2",
+  "removed": [
+    {
+      "source": "way/925221226",
+      "reason": "member",
+      "retainedBy": "way/707365790"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district nanshan --apply"
+}

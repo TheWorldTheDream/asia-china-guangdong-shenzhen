@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440308-yantian-port-maritime-center",
   "slug": "yantian-port-maritime-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/yantian",
   "adcode": "440308",
   "name": "盐田壹海国际海滨航运中心",
@@ -44,7 +45,9 @@
       "https://www.openstreetmap.org/way/1245159269",
       "https://commons.wikimedia.org/wiki/Category:Yantian_District"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "盐田壹海国际海滨航运中心 — Architectural & Footprint Verification (way/1245159269)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Yantian_District",

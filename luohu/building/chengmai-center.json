@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440303-chengmai-center",
   "slug": "chengmai-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/luohu",
   "adcode": "440303",
   "name": "城脉中心",
@@ -44,7 +45,9 @@
       "https://www.openstreetmap.org/way/1271754601",
       "https://www.skyscrapercenter.com/building/chengmai-center/31157"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "城脉中心 — Architectural & Footprint Verification (way/1271754601)",
         "descriptionUrl": "https://www.skyscrapercenter.com/building/chengmai-center/31157",

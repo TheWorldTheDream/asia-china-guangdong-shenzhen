@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440305-hanking-center",
   "slug": "hanking-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/nanshan",
   "adcode": "440305",
   "name": "汉京金融中心",
@@ -46,7 +47,9 @@
       "https://commons.wikimedia.org/wiki/Category:Hanking_Center",
       "https://www.skyscrapercenter.com/building/hanking-center-tower/14908"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "汉京金融中心 — Architectural & Footprint Verification (way/707365790)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Hanking_Center",

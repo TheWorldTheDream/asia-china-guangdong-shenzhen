@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440305-one-shenzhen-bay-t7",
   "slug": "one-shenzhen-bay-t7",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/nanshan",
   "adcode": "440305",
   "name": "深圳湾一号 T7 主塔",
@@ -44,7 +45,9 @@
       "https://www.openstreetmap.org/way/571169591",
       "https://www.skyscrapercenter.com/building/one-shenzhen-bay-tower-7/16301"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "深圳湾一号 T7 主塔 — Architectural & Footprint Verification (way/571169591)",
         "descriptionUrl": "https://www.skyscrapercenter.com/building/one-shenzhen-bay-tower-7/16301",

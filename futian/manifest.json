@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v6-e0c8333c0752",
+  "buildId": "hydro-b408f18de091",
   "id": "asia/china/guangdong/shenzhen/futian",
   "adcode": "440304",
   "name": "深圳市福田区（平安金融中心CBD · 市民中心 · 香蜜湖 · 河套）",
@@ -81,14 +81,14 @@
     }
   },
   "stats": {
-    "buildingsCount": 3097,
-    "buildingsMidCount": 2460,
-    "landmarkCutouts": 637,
-    "landmarksCount": 636,
-    "landmarkBuildingsCount": 636,
+    "buildingsCount": 3093,
+    "buildingsMidCount": 2461,
+    "landmarkCutouts": 632,
+    "landmarksCount": 632,
+    "landmarkBuildingsCount": 632,
     "unmodeledOver100mCount": 0,
     "heightSources": {
-      "osm": 2330,
+      "osm": 2326,
       "dsm": 48,
       "typology": 719
     },
@@ -96,7 +96,7 @@
       "residential_balcony_tower": 1108,
       "tech_headquarters": 128,
       "industrial_depot": 43,
-      "modern_curtain_tower": 862,
+      "modern_curtain_tower": 863,
       "jiangnan_heritage": 3,
       "financial_gold_tower": 144,
       "academic_campus": 172
@@ -107,21 +107,26 @@
       376.75
     ],
     "bytes": {
-      "terrainLow": 535148,
-      "terrainMid": 3645956,
-      "water": 998784,
+      "terrainLow": 1444432,
+      "terrainMid": 5187688,
+      "water": 1711912,
       "roads": 6279264,
-      "buildingsLow": 9529384,
-      "buildingsMid": 19706944
+      "buildingsLow": 9525384,
+      "buildingsMid": 19716972
     },
     "triangles": {
-      "terrainLow": 15470,
-      "terrainMid": 106594,
-      "water": 27139,
+      "terrainLow": 42154,
+      "terrainMid": 151989,
+      "water": 35987,
       "roads": 104636,
-      "buildingsLow": 106333,
-      "buildingsMid": 275518
-    }
+      "buildingsLow": 106293,
+      "buildingsMid": 275662
+    },
+    "footprintDuplicatesResolved": 4,
+    "recentPhotoVerifiedLandmarksCount": 0,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "legacyPhotoAuditPendingCount": 2,
+    "proceduralLandmarksCount": 630
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
   "attribution": [
@@ -132,10 +137,24 @@
       "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,100 building footprints."
     },
     {
-      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
-      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
       "url": "https://registry.opendata.aws/terrain-tiles/",
-      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 17.65,
+      "gridSize": [
+        220,
+        220
+      ],
+      "gridSpacingApproxM": [
+        64.26,
+        48.32
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.35–2850 m, low water-mask cells below 4.5 m set to 0.45 m, then rounded to 0.01 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred.",
+      "landCoverMethod": "Classification derived from OpenStreetMap water, roads and buildings, elevation and local vegetation rules."
     },
     {
       "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
@@ -143,5 +162,29 @@
       "url": "https://github.com/TheWorldTheDream/asia-china-guangdong-shenzhen",
       "notes": "100% >100m towers (595) and city-representative landmarks refined to LoD3."
     }
-  ]
+  ],
+  "waterModel": {
+    "source": "OpenStreetMap water polygons and open waterways (ODbL-1.0)",
+    "method": "Union of mapped banks preserving holes. Missing open canal or river widths estimated along mapped lines. Raster classes never extend the water boundary.",
+    "mappedAreaM2": 146789990.01,
+    "surfaceAreaM2": 146858095.5,
+    "elevationMethod": "Local DEM estimates with gradient-limited connecting reaches. Level lake and reservoir stages use interior samples or a local fallback. TIN shoreline controls and triangle intersection constraints maintain 0.08 m minimum terrain clearance at both LODs. Not bathymetry or live tide.",
+    "stageReferences": {
+      "seaDatumM": 0.0
+    },
+    "rangeM": [
+      0.0,
+      204.5147
+    ],
+    "navigation": {
+      "points": 154,
+      "method": "One continuous mapped river, ferry or configured route using a nominal 52 m inward bank buffer. Heights sampled on the rendered triangles. Empty if no qualifying route."
+    },
+    "shorelineSimplificationM": {
+      "detailed": 0.75,
+      "context": 6.0,
+      "additional": 0.0
+    },
+    "contextMinimumAreaM2": 150
+  }
 }

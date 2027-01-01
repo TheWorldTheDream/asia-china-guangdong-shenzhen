@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440306-oh-bay-ferris-wheel",
   "slug": "oh-bay-ferris-wheel",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/guangdong/shenzhen/baoan",
   "adcode": "440306",
   "name": "欢乐港湾“湾区之光”摩天轮",
@@ -44,7 +45,9 @@
       "https://www.openstreetmap.org/way/914175455",
       "https://commons.wikimedia.org/wiki/Category:Bay_Glory"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "欢乐港湾“湾区之光”摩天轮 — Architectural & Footprint Verification (way/914175455)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Bay_Glory",

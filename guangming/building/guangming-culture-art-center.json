@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440311-guangming-culture-art-center",
   "slug": "guangming-culture-art-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/guangdong/shenzhen/guangming",
   "adcode": "440311",
   "name": "光明文化艺术中心（光明之眼）",
@@ -42,7 +43,9 @@
       "https://www.openstreetmap.org/way/100000",
       "https://commons.wikimedia.org/wiki/Category:Guangming_District"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "光明文化艺术中心（光明之眼） — Architectural & Footprint Verification (way/100000)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Guangming_District",

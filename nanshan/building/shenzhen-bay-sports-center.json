@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440305-shenzhen-bay-sports-center",
   "slug": "shenzhen-bay-sports-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/guangdong/shenzhen/nanshan",
   "adcode": "440305",
   "name": "深圳湾体育中心（春茧）",
@@ -45,7 +46,9 @@
       "https://www.openstreetmap.org/way/665408865",
       "https://commons.wikimedia.org/wiki/Category:Shenzhen_Bay_Sports_Center"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "深圳湾体育中心（春茧） — Architectural & Footprint Verification (way/665408865)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_Bay_Sports_Center",

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440304-shum-yip-upperhills",
   "slug": "shum-yip-upperhills",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/futian",
   "adcode": "440304",
   "name": "深业上城双塔（T1 & T2）",
@@ -47,7 +48,9 @@
       "https://commons.wikimedia.org/wiki/Category:Shum_Yip_Upperhills",
       "https://www.skyscrapercenter.com/building/shum-yip-upperhills-tower-1/13447"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "深业上城双塔（T1 & T2） — Architectural & Footprint Verification (way/684494961)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shum_Yip_Upperhills",

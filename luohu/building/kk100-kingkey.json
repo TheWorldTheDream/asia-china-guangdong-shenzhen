@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440303-kk100-kingkey",
   "slug": "kk100-kingkey",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/guangdong/shenzhen/luohu",
   "adcode": "440303",
   "name": "京基100大厦",
@@ -46,7 +47,9 @@
       "https://commons.wikimedia.org/wiki/Category:KK100",
       "https://www.skyscrapercenter.com/building/kk100/173"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "京基100大厦 — Architectural & Footprint Verification (way/164033632)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:KK100",

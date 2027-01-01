@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440304-shenzhen-stock-exchange",
   "slug": "shenzhen-stock-exchange",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/guangdong/shenzhen/futian",
   "adcode": "440304",
   "name": "深圳证券交易所广场（空中悬挑基座）",
@@ -45,7 +46,9 @@
       "https://commons.wikimedia.org/wiki/Category:Shenzhen_Stock_Exchange",
       "https://www.skyscrapercenter.com/building/shenzhen-stock-exchange/2704"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "深圳证券交易所广场（空中悬挑基座） — Architectural & Footprint Verification (way/923157986)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Shenzhen_Stock_Exchange",

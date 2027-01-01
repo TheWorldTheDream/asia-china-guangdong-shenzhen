@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440304-ping-an-finance-centre",
   "slug": "ping-an-finance-centre",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/futian",
   "adcode": "440304",
   "name": "深圳平安金融中心",
@@ -45,7 +46,9 @@
       "https://commons.wikimedia.org/wiki/Category:Ping_An_Finance_Centre",
       "https://www.skyscrapercenter.com/building/ping-an-finance-center/54"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "深圳平安金融中心 — Architectural & Footprint Verification (way/535860513)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Ping_An_Finance_Centre",

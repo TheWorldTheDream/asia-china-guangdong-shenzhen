@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-440310-pingshan-yanzihu-convention-center",
   "slug": "pingshan-yanzihu-convention-center",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/guangdong/shenzhen/pingshan",
   "adcode": "440310",
   "name": "坪山燕子湖国际会展中心",
@@ -44,7 +45,9 @@
       "https://www.openstreetmap.org/way/1264997155",
       "https://commons.wikimedia.org/wiki/Category:Pingshan_District"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "坪山燕子湖国际会展中心 — Architectural & Footprint Verification (way/1264997155)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Pingshan_District",
